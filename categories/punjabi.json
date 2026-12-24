@@ -1,10 +1,26 @@
 [
   {
-    "id": "_ekNTRRW1uc",
-    "title": "Raule (Official Video) Prem Dhillon ft. Iqbal | The Kidd | Brampton Studio | New Punjabi Song 2026",
-    "channel": "Brampton Studio",
-    "thumbnail": "https://i.ytimg.com/vi/_ekNTRRW1uc/hqdefault.jpg",
-    "duration": 128,
+    "id": "hhiOpJED_Uc",
+    "title": "Dumalla (Official Video) | Garry Sandhu feat. Raja Kang | Savraj | New Punjabi Song 2026",
+    "channel": "Garry Sandhu",
+    "thumbnail": "https://i.ytimg.com/vi/hhiOpJED_Uc/hqdefault.jpg",
+    "duration": 204,
+    "category": "punjabi"
+  },
+  {
+    "id": "yZORVnUbhBQ",
+    "title": "Ittar 8K | Jasmine Sandlas, Prabh Uppal | B Praak | Jaani | Arvvindr S Khaira",
+    "channel": "DM - Desi Melodies",
+    "thumbnail": "https://i.ytimg.com/vi/yZORVnUbhBQ/hqdefault.jpg",
+    "duration": 197,
+    "category": "punjabi"
+  },
+  {
+    "id": "214_iL5BQrI",
+    "title": "Luxury (Official Video) Cheema Y | Gur Sidhu | Punjabi Song 2026",
+    "channel": "Brown Town Music",
+    "thumbnail": "https://i.ytimg.com/vi/214_iL5BQrI/hqdefault.jpg",
+    "duration": 197,
     "category": "punjabi"
   },
   {
@@ -24,51 +40,11 @@
     "category": "punjabi"
   },
   {
-    "id": "Uk_Hr1-sDAY",
-    "title": "MIRZAPUR (Lyrical Video) R Nait ft. Gurlez Akhtar | New Punjabi Song 2026",
-    "channel": "White Hill Music",
-    "thumbnail": "https://i.ytimg.com/vi/Uk_Hr1-sDAY/hqdefault.jpg",
-    "duration": 226,
-    "category": "punjabi"
-  },
-  {
     "id": "Dog4cKZ-EXc",
     "title": "SIDHU MOOSE WALA - PHANTOM FERRARI (MUSIC VIDEO) | Intense | New Punjabi Song 2026",
     "channel": "SagaHits and Sidhu Moose Wala",
     "thumbnail": "https://i.ytimg.com/vi/Dog4cKZ-EXc/hqdefault.jpg",
     "duration": 271,
-    "category": "punjabi"
-  },
-  {
-    "id": "78iVnV4HU9Y",
-    "title": "Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
-    "channel": "Karan Aujla",
-    "thumbnail": "https://i.ytimg.com/vi/78iVnV4HU9Y/hqdefault.jpg",
-    "duration": 185,
-    "category": "punjabi"
-  },
-  {
-    "id": "MPQjlhNYL1Q",
-    "title": "Fer Kado - Kulwinder Sohi (Video) | Gur Sidhu | New Punjabi Song 2026",
-    "channel": "Trending Sohi",
-    "thumbnail": "https://i.ytimg.com/vi/MPQjlhNYL1Q/hqdefault.jpg",
-    "duration": 511,
-    "category": "punjabi"
-  },
-  {
-    "id": "qA_doR1lYe8",
-    "title": "2 Peg (Official Music Video) Gulab Sidhu | Kulshan Sandhu | Latest Punjabi Songs 2026",
-    "channel": "Saregama Punjabi",
-    "thumbnail": "https://i.ytimg.com/vi/qA_doR1lYe8/hqdefault.jpg",
-    "duration": 139,
-    "category": "punjabi"
-  },
-  {
-    "id": "96cDSONh5XA",
-    "title": "Akh Ni Launde (HD Video) | Sabba | Latest Punjabi Songs 2026 | New Punjabi Songs 2026| Speed Records",
-    "channel": "Speed Records",
-    "thumbnail": "https://i.ytimg.com/vi/96cDSONh5XA/hqdefault.jpg",
-    "duration": 171,
     "category": "punjabi"
   },
   {
@@ -80,6 +56,46 @@
     "category": "punjabi"
   },
   {
+    "id": "MPQjlhNYL1Q",
+    "title": "Fer Kado - Kulwinder Sohi (Video) | Gur Sidhu | New Punjabi Song 2026",
+    "channel": "Trending Sohi",
+    "thumbnail": "https://i.ytimg.com/vi/MPQjlhNYL1Q/hqdefault.jpg",
+    "duration": 511,
+    "category": "punjabi"
+  },
+  {
+    "id": "nzdkuDU1M8c",
+    "title": "Dulla - Hands Up (Official Music Video) | Sunday Music | Panjabi Song 2026",
+    "channel": "Sunday Music Official",
+    "thumbnail": "https://i.ytimg.com/vi/nzdkuDU1M8c/hqdefault.jpg",
+    "duration": 200,
+    "category": "punjabi"
+  },
+  {
+    "id": "78iVnV4HU9Y",
+    "title": "Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
+    "channel": "Karan Aujla",
+    "thumbnail": "https://i.ytimg.com/vi/78iVnV4HU9Y/hqdefault.jpg",
+    "duration": 185,
+    "category": "punjabi"
+  },
+  {
+    "id": "2ZPKLP80Wxk",
+    "title": "Pataka (Official Music Video) | Kulwinder Sohi | Gaiphy | New Punjabi Song 2026",
+    "channel": "DropBeats Studio",
+    "thumbnail": "https://i.ytimg.com/vi/2ZPKLP80Wxk/hqdefault.jpg",
+    "duration": 154,
+    "category": "punjabi"
+  },
+  {
+    "id": "OMWpLuU4CfA",
+    "title": "Sheesha (Official Video): Harman Virk | Gurlej Akhtar | Kulshan Sandhu | New Punjabi songs 2026",
+    "channel": "Top Notch Music",
+    "thumbnail": "https://i.ytimg.com/vi/OMWpLuU4CfA/hqdefault.jpg",
+    "duration": 156,
+    "category": "punjabi"
+  },
+  {
     "id": "MWL9atqA0bw",
     "title": "Gang of Majha | Roop Bhullar | SKY Digital | New Punjabi Songs | Latest Punjabi Songs",
     "channel": "Roop Bhullar",
@@ -88,99 +104,19 @@
     "category": "punjabi"
   },
   {
-    "id": "214_iL5BQrI",
-    "title": "Luxury (Official Video) Cheema Y | Gur Sidhu | Punjabi Song 2026",
-    "channel": "Brown Town Music",
-    "thumbnail": "https://i.ytimg.com/vi/214_iL5BQrI/hqdefault.jpg",
-    "duration": 197,
+    "id": "_nchpKVMPzU",
+    "title": "Lagda Na Jee | Amrinder Gill | New Punjabi Songs 2026 | Latest Punjabi Songs 2026 | Speed Records",
+    "channel": "Speed Records",
+    "thumbnail": "https://i.ytimg.com/vi/_nchpKVMPzU/hqdefault.jpg",
+    "duration": 174,
     "category": "punjabi"
   },
   {
-    "id": "pPJFd1abXBY",
-    "title": "Pakhiaan ( Official  Video ) Himmat sandhu | Jay B | New punjabi Songs 2026",
-    "channel": "Himmat Sandhu",
-    "thumbnail": "https://i.ytimg.com/vi/pPJFd1abXBY/hqdefault.jpg",
-    "duration": 196,
-    "category": "punjabi"
-  },
-  {
-    "id": "4ZZ5oRgF5qw",
-    "title": "STT- Navaan Sandhu | Bajwa | Rxtro ( Official Music Video )",
-    "channel": "Navaan Sandhu and BAJWA",
-    "thumbnail": "https://i.ytimg.com/vi/4ZZ5oRgF5qw/hqdefault.jpg",
-    "duration": 250,
-    "category": "punjabi"
-  },
-  {
-    "id": "HuDVJ7HvXsY",
-    "title": "TAAMA JAAMA (OFFICIAL VIDEO) - GIPPY GREWAL | SIKANDAR | MAD MIX | JP47 | NEW PUNJABI SONG 2026",
-    "channel": "Humble Music",
-    "thumbnail": "https://i.ytimg.com/vi/HuDVJ7HvXsY/hqdefault.jpg",
-    "duration": 165,
-    "category": "punjabi"
-  },
-  {
-    "id": "vm92MBLZH4U",
-    "title": "Breezy (Official Music Video) Gur Sidhu | Kaptaan | Punjabi Song 2026",
-    "channel": "Brown Town Music",
-    "thumbnail": "https://i.ytimg.com/vi/vm92MBLZH4U/hqdefault.jpg",
-    "duration": 159,
-    "category": "punjabi"
-  },
-  {
-    "id": "fUaBbeRYaMM",
-    "title": "Taur (Official Video) Prem Dhillon ft. Sardar Khehra | The Kidd | | New Punjabi Song 2026",
-    "channel": "Brampton Studio",
-    "thumbnail": "https://i.ytimg.com/vi/fUaBbeRYaMM/hqdefault.jpg",
-    "duration": 126,
-    "category": "punjabi"
-  },
-  {
-    "id": "qD0pne6-vdE",
-    "title": "Babbu Maan - GANDASI (Official Video) | Latest Punjabi Songs 2026",
-    "channel": "Babbu Maan",
-    "thumbnail": "https://i.ytimg.com/vi/qD0pne6-vdE/hqdefault.jpg",
-    "duration": 226,
-    "category": "punjabi"
-  },
-  {
-    "id": "3xDL5130W04",
-    "title": "Mahol (Official Video) Pardeep Sran | Arsh Sidhu | Gaiphy  | New Punjabi Songs 2026 | Punjabi Songs",
-    "channel": "Red Leaf Music",
-    "thumbnail": "https://i.ytimg.com/vi/3xDL5130W04/hqdefault.jpg",
-    "duration": 154,
-    "category": "punjabi"
-  },
-  {
-    "id": "eqN9sLmRZpQ",
-    "title": "Manifest (Official Video) Gur Sidhu Ft. Elwa Saleh | Kaptaan | Punjabi Song 2026",
-    "channel": "Brown Town Music",
-    "thumbnail": "https://i.ytimg.com/vi/eqN9sLmRZpQ/hqdefault.jpg",
-    "duration": 185,
-    "category": "punjabi"
-  },
-  {
-    "id": "XInb4JKH_no",
-    "title": "Beretta (Official Music Video) | Kulwinder Sohi | Nagii | Syphr | New Punjabi Song 2026",
-    "channel": "DropBeats Studio",
-    "thumbnail": "https://i.ytimg.com/vi/XInb4JKH_no/hqdefault.jpg",
-    "duration": 127,
-    "category": "punjabi"
-  },
-  {
-    "id": "EBBThc18l28",
-    "title": "Self Defence (Official Video) Kotti ft Gurnoor Narwal | New Punjabi Songs 2026",
-    "channel": "315 Records  and Kotti",
-    "thumbnail": "https://i.ytimg.com/vi/EBBThc18l28/hqdefault.jpg",
-    "duration": 193,
-    "category": "punjabi"
-  },
-  {
-    "id": "Y1dZVv4UwA4",
-    "title": "Chamar Doabe De | Rajni Thakkarwal | Ram Bhogpuria | New Punjabi Song 2026",
-    "channel": "RJ BEATS BHAKTI",
-    "thumbnail": "https://i.ytimg.com/vi/Y1dZVv4UwA4/hqdefault.jpg",
-    "duration": 234,
+    "id": "xwemAnWr8c0",
+    "title": "KHUSH QAINAAT (Unplugged) | Gurdas Maan | Official Video | New Punjabi Song 2026",
+    "channel": "Gurdas Maan",
+    "thumbnail": "https://i.ytimg.com/vi/xwemAnWr8c0/hqdefault.jpg",
+    "duration": 237,
     "category": "punjabi"
   },
   {
@@ -192,11 +128,35 @@
     "category": "punjabi"
   },
   {
-    "id": "SjUrIDtLoUQ",
-    "title": "Khan Bhaini - Ki Jattiye (Official Video) | New Punjabi Songs 2026",
-    "channel": "Khan Bhaini",
-    "thumbnail": "https://i.ytimg.com/vi/SjUrIDtLoUQ/hqdefault.jpg",
-    "duration": 194,
+    "id": "EBBThc18l28",
+    "title": "Self Defence (Official Video) Kotti ft Gurnoor Narwal | New Punjabi Songs 2026",
+    "channel": "315 Records  and Kotti",
+    "thumbnail": "https://i.ytimg.com/vi/EBBThc18l28/hqdefault.jpg",
+    "duration": 193,
+    "category": "punjabi"
+  },
+  {
+    "id": "aOZIsYz8qMY",
+    "title": "LEGACY (Official Video) | Guntaj Dandiwal | Happy Rode | Chakkven | New Punjabi Song 2026",
+    "channel": "SagaHits",
+    "thumbnail": "https://i.ytimg.com/vi/aOZIsYz8qMY/hqdefault.jpg",
+    "duration": 199,
+    "category": "punjabi"
+  },
+  {
+    "id": "Uk_Hr1-sDAY",
+    "title": "MIRZAPUR (Lyrical Video) R Nait ft. Gurlez Akhtar | New Punjabi Song 2026",
+    "channel": "White Hill Music",
+    "thumbnail": "https://i.ytimg.com/vi/Uk_Hr1-sDAY/hqdefault.jpg",
+    "duration": 226,
+    "category": "punjabi"
+  },
+  {
+    "id": "yrq3OrQybd4",
+    "title": "Jatt Mehkma | Dilpreet Dhillon  Ft. Harman Brar | Desi Crew | Balkar | New Latest Punjabi Songs 2026",
+    "channel": "Bang Mp3",
+    "thumbnail": "https://i.ytimg.com/vi/yrq3OrQybd4/hqdefault.jpg",
+    "duration": 868,
     "category": "punjabi"
   },
   {
@@ -208,27 +168,99 @@
     "category": "punjabi"
   },
   {
-    "id": "3_DP8RaOLEo",
-    "title": "Power  ( Official Video ) Himmat sandhu | Kahlon | Nav Dhiman | New punjabi Songs 2026",
+    "id": "eqN9sLmRZpQ",
+    "title": "Manifest (Official Video) Gur Sidhu Ft. Elwa Saleh | Kaptaan | Punjabi Song 2026",
+    "channel": "Brown Town Music",
+    "thumbnail": "https://i.ytimg.com/vi/eqN9sLmRZpQ/hqdefault.jpg",
+    "duration": 185,
+    "category": "punjabi"
+  },
+  {
+    "id": "HuDVJ7HvXsY",
+    "title": "TAAMA JAAMA (OFFICIAL VIDEO) - GIPPY GREWAL | SIKANDAR | MAD MIX | JP47 | NEW PUNJABI SONG 2026",
+    "channel": "Humble Music",
+    "thumbnail": "https://i.ytimg.com/vi/HuDVJ7HvXsY/hqdefault.jpg",
+    "duration": 165,
+    "category": "punjabi"
+  },
+  {
+    "id": "rUdcCy9ZUbg",
+    "title": "LALKARA (Full Video) Deep Jandu | Jelly | The Golden Era | Latest Punjabi Songs 2026 - Geet MP3",
+    "channel": "Geet MP3 Punjabi",
+    "thumbnail": "https://i.ytimg.com/vi/rUdcCy9ZUbg/hqdefault.jpg",
+    "duration": 262,
+    "category": "punjabi"
+  },
+  {
+    "id": "6T8iIkMSvoA",
+    "title": "Dusk & Dawn - Nimrat Khaira I Just Overrated",
+    "channel": "Brown Studios",
+    "thumbnail": "https://i.ytimg.com/vi/6T8iIkMSvoA/hqdefault.jpg",
+    "duration": 155,
+    "category": "punjabi"
+  },
+  {
+    "id": "tz8nh-16JWg",
+    "title": "KUNDHIYAN (official video) | RANJIT BAWA | KAPTAAN | BLACK VIRUS | NAVJIT BUTTAR | NEW PUNJABI SONGS",
+    "channel": "Ranjit Bawa Music",
+    "thumbnail": "https://i.ytimg.com/vi/tz8nh-16JWg/hqdefault.jpg",
+    "duration": 254,
+    "category": "punjabi"
+  },
+  {
+    "id": "ihVx0_Qn5fA",
+    "title": "Have Mercy (Official Video) | Jerry x Happy Raikoti ft. Pranjal Dahiya | New Punjabi Song 2026",
+    "channel": "Speed Records",
+    "thumbnail": "https://i.ytimg.com/vi/ihVx0_Qn5fA/hqdefault.jpg",
+    "duration": 177,
+    "category": "punjabi"
+  },
+  {
+    "id": "3xDL5130W04",
+    "title": "Mahol (Official Video) Pardeep Sran | Arsh Sidhu | Gaiphy  | New Punjabi Songs 2026 | Punjabi Songs",
+    "channel": "Red Leaf Music",
+    "thumbnail": "https://i.ytimg.com/vi/3xDL5130W04/hqdefault.jpg",
+    "duration": 154,
+    "category": "punjabi"
+  },
+  {
+    "id": "xBHiYwNfriQ",
+    "title": "CHAIN GAWACHA (Official Video) | VARINDER BRAR | Latest Punjabi Songs 2026",
+    "channel": "T-Series Apna Punjab",
+    "thumbnail": "https://i.ytimg.com/vi/xBHiYwNfriQ/hqdefault.jpg",
+    "duration": 176,
+    "category": "punjabi"
+  },
+  {
+    "id": "TWjiY6jy-HU",
+    "title": "ZAKHAM (Official Video) | KS Makhan | New Punjabi Songs 2026 | Latest Punjabi Songs",
+    "channel": "KS MAKHAN OFFICIAL and Hot Shot Music",
+    "thumbnail": "https://i.ytimg.com/vi/TWjiY6jy-HU/hqdefault.jpg",
+    "duration": 255,
+    "category": "punjabi"
+  },
+  {
+    "id": "pPJFd1abXBY",
+    "title": "Pakhiaan ( Official  Video ) Himmat sandhu | Jay B | New punjabi Songs 2026",
     "channel": "Himmat Sandhu",
-    "thumbnail": "https://i.ytimg.com/vi/3_DP8RaOLEo/hqdefault.jpg",
-    "duration": 187,
+    "thumbnail": "https://i.ytimg.com/vi/pPJFd1abXBY/hqdefault.jpg",
+    "duration": 196,
     "category": "punjabi"
   },
   {
-    "id": "gYmf-Eqkstw",
-    "title": "Refugee (Official Music Video) Jordan Sandhu | Latest Punjabi Songs 2026",
-    "channel": "Jordan Sandhu",
-    "thumbnail": "https://i.ytimg.com/vi/gYmf-Eqkstw/hqdefault.jpg",
-    "duration": 152,
+    "id": "2W3AGnAD62I",
+    "title": "MUNDA KAALE RANG DA (Official Video) | JIGAR | Latest Punjabi Songs 2026 | T-Series",
+    "channel": "T-Series Apna Punjab",
+    "thumbnail": "https://i.ytimg.com/vi/2W3AGnAD62I/hqdefault.jpg",
+    "duration": 157,
     "category": "punjabi"
   },
   {
-    "id": "zGiW19vr6HQ",
-    "title": "Morni ( Official Video ) Harvi | New Punjabi Song 2026 | Bang Music ",
-    "channel": "BANG Music",
-    "thumbnail": "https://i.ytimg.com/vi/zGiW19vr6HQ/hqdefault.jpg",
-    "duration": 129,
+    "id": "IMpzpuomr1s",
+    "title": "Laare - Mankirt Aulakh Ft Hashmat Sultana | Saabi Bhinder | Avvy Sra | New Punjabi Song 2026",
+    "channel": "Mankirt Aulakh",
+    "thumbnail": "https://i.ytimg.com/vi/IMpzpuomr1s/hqdefault.jpg",
+    "duration": 178,
     "category": "punjabi"
   },
   {
@@ -248,91 +280,75 @@
     "category": "punjabi"
   },
   {
-    "id": "tz8nh-16JWg",
-    "title": "KUNDHIYAN (official video) | RANJIT BAWA | KAPTAAN | BLACK VIRUS | NAVJIT BUTTAR | NEW PUNJABI SONGS",
-    "channel": "Ranjit Bawa Music",
-    "thumbnail": "https://i.ytimg.com/vi/tz8nh-16JWg/hqdefault.jpg",
-    "duration": 254,
+    "id": "4ZZ5oRgF5qw",
+    "title": "STT- Navaan Sandhu | Bajwa | Rxtro ( Official Music Video )",
+    "channel": "Navaan Sandhu and BAJWA",
+    "thumbnail": "https://i.ytimg.com/vi/4ZZ5oRgF5qw/hqdefault.jpg",
+    "duration": 250,
     "category": "punjabi"
   },
   {
-    "id": "478GFvQ8MNk",
-    "title": "JUST YOU (OFFICIAL VIDEO) TARSEM JASSAR | PAV DHARIA | LATEST PUNJABI SONG 2026",
-    "channel": "Vehli Janta Films and VehliJantaRecords",
-    "thumbnail": "https://i.ytimg.com/vi/478GFvQ8MNk/hqdefault.jpg",
-    "duration": 164,
-    "category": "punjabi"
-  },
-  {
-    "id": "IOoPL_zmLqk",
-    "title": "Baba Marley (Official Audio) Cheema Y | Gur Sidhu | Punjabi Song 2026",
-    "channel": "Brown Town Music",
-    "thumbnail": "https://i.ytimg.com/vi/IOoPL_zmLqk/hqdefault.jpg",
-    "duration": 125,
-    "category": "punjabi"
-  },
-  {
-    "id": "2ZPKLP80Wxk",
-    "title": "Pataka (Official Music Video) | Kulwinder Sohi | Gaiphy | New Punjabi Song 2026",
+    "id": "XInb4JKH_no",
+    "title": "Beretta (Official Music Video) | Kulwinder Sohi | Nagii | Syphr | New Punjabi Song 2026",
     "channel": "DropBeats Studio",
-    "thumbnail": "https://i.ytimg.com/vi/2ZPKLP80Wxk/hqdefault.jpg",
-    "duration": 154,
+    "thumbnail": "https://i.ytimg.com/vi/XInb4JKH_no/hqdefault.jpg",
+    "duration": 127,
     "category": "punjabi"
   },
   {
-    "id": "0tnbKiLiPt0",
-    "title": "Banere Te - (Official Music Video) Amrinder Gill | Raj Ranjodh | Hazir",
-    "channel": "Rhythm Boyz and Amrinder Gill",
-    "thumbnail": "https://i.ytimg.com/vi/0tnbKiLiPt0/hqdefault.jpg",
-    "duration": 162,
+    "id": "GOQrZnJ3DnA",
+    "title": "END KARTI (Official Music Video) Sardar Khehra | New Punjabi Songs 2026 | Latest Punjabi Songs 2026",
+    "channel": "Sardar Khehra",
+    "thumbnail": "https://i.ytimg.com/vi/GOQrZnJ3DnA/hqdefault.jpg",
+    "duration": 194,
     "category": "punjabi"
   },
   {
-    "id": "zxbDTgRivGI",
-    "title": "GUTS : OFFICIAL VIDEO | AMRIT MAAN | DESI CREW | LATEST PUNJABI SONGS 2026",
-    "channel": "Amrit Maan",
-    "thumbnail": "https://i.ytimg.com/vi/zxbDTgRivGI/hqdefault.jpg",
-    "duration": 171,
+    "id": "RA6R22nedK0",
+    "title": "Brownie (Official Music Video) Cheema Y | Gur Sidhu | Punjabi Song 2026",
+    "channel": "Brown Town Music",
+    "thumbnail": "https://i.ytimg.com/vi/RA6R22nedK0/hqdefault.jpg",
+    "duration": 163,
     "category": "punjabi"
   },
   {
-    "id": "z47bvWeWNfk",
-    "title": "Daur (Official Video) KS Makhan & Karam Brar | New Punjabi Songs 2026 | Latest Punjabi Song",
-    "channel": "KS MAKHAN OFFICIAL",
-    "thumbnail": "https://i.ytimg.com/vi/z47bvWeWNfk/hqdefault.jpg",
-    "duration": 167,
+    "id": "yrFoTUpogdc",
+    "title": "Ludhiana (Official Video) Kulwinder Sohi | Kiran Bajwa | New Punjabi Songs 2026",
+    "channel": "Leaf Records",
+    "thumbnail": "https://i.ytimg.com/vi/yrFoTUpogdc/hqdefault.jpg",
+    "duration": 174,
     "category": "punjabi"
   },
   {
-    "id": "OQZGfcKycn4",
-    "title": "THAH THAH (Official Video)| RANJIT BAWA | NARINDER BATTH |DESI CREW|TRUE MAKERS|Latest Punjabi Songs",
-    "channel": "Ranjit Bawa Music",
-    "thumbnail": "https://i.ytimg.com/vi/OQZGfcKycn4/hqdefault.jpg",
-    "duration": 219,
+    "id": "YhZyztm4fLE",
+    "title": "POLICE (Music Video) Shree Brar | Gurlez Akhtar | New Punjabi Song",
+    "channel": "Shree Brar",
+    "thumbnail": "https://i.ytimg.com/vi/YhZyztm4fLE/hqdefault.jpg",
+    "duration": 199,
     "category": "punjabi"
   },
   {
-    "id": "sEo3fL8OPoQ",
-    "title": "Opps (Official Video) Ammy Virk | Arjan Virk | Ary B | New Punjabi Songs 2026",
-    "channel": "Ammy Virk",
-    "thumbnail": "https://i.ytimg.com/vi/sEo3fL8OPoQ/hqdefault.jpg",
-    "duration": 134,
+    "id": "0nHwItmQxBY",
+    "title": "G Who (Official Music Video) NIJJAR | Autobiography | Latest Punjabi Song 2026",
+    "channel": "Saregama Punjabi and 2 more",
+    "thumbnail": "https://i.ytimg.com/vi/0nHwItmQxBY/hqdefault.jpg",
+    "duration": 189,
     "category": "punjabi"
   },
   {
-    "id": "nA0h7RWxpCI",
-    "title": "Waah Waah (Official Video) - Ravinder Grewal | Jay K|New Punjabi Song 2026|Latest Punjabi Songs 2026",
-    "channel": "Tedi Pag Records",
-    "thumbnail": "https://i.ytimg.com/vi/nA0h7RWxpCI/hqdefault.jpg",
-    "duration": 214,
+    "id": "jf_lf3kmsE0",
+    "title": "CHEMISTRY - DILPREET DHILLON ft.Harman Brar | OFFICIAL VIDEO | LATEST PUNJABI SONGS 2026",
+    "channel": "Bang Mp3 and 2 more",
+    "thumbnail": "https://i.ytimg.com/vi/jf_lf3kmsE0/hqdefault.jpg",
+    "duration": 975,
     "category": "punjabi"
   },
   {
-    "id": "SrsnrxBp9jM",
-    "title": "Morni (Official Video) Jot Harjot | Jasmeen Akhtar | New Punjabi song 2026",
-    "channel": "True Music",
-    "thumbnail": "https://i.ytimg.com/vi/SrsnrxBp9jM/hqdefault.jpg",
-    "duration": 154,
+    "id": "cTnq45BJi9I",
+    "title": "HAAYE JATTA (Official Video) HAPPY RAIKOTI | Latest Punjabi Songs 2026",
+    "channel": "T-Series Apna Punjab and Happy Raikoti",
+    "thumbnail": "https://i.ytimg.com/vi/cTnq45BJi9I/hqdefault.jpg",
+    "duration": 155,
     "category": "punjabi"
   },
   {
@@ -344,6 +360,30 @@
     "category": "punjabi"
   },
   {
+    "id": "P9X39CPVO14",
+    "title": "Good Luck Charm (Official Song) Gulab Sidhu | Jasmeen Akhtar | Jang Dhillon | New Punjabi Songs 2026",
+    "channel": "Leaf Records",
+    "thumbnail": "https://i.ytimg.com/vi/P9X39CPVO14/hqdefault.jpg",
+    "duration": 234,
+    "category": "punjabi"
+  },
+  {
+    "id": "Q_cqFVqYEWg",
+    "title": "Sukhaan Sukhde (Official Video) | Jassie Gill | FEENIX | Ammit Creations | Punjabi Song | Love Song",
+    "channel": "Jassie Gill",
+    "thumbnail": "https://i.ytimg.com/vi/Q_cqFVqYEWg/hqdefault.jpg",
+    "duration": 163,
+    "category": "punjabi"
+  },
+  {
+    "id": "96cDSONh5XA",
+    "title": "Akh Ni Launde (HD Video) | Sabba | Latest Punjabi Songs 2026 | New Punjabi Songs 2026| Speed Records",
+    "channel": "Speed Records",
+    "thumbnail": "https://i.ytimg.com/vi/96cDSONh5XA/hqdefault.jpg",
+    "duration": 171,
+    "category": "punjabi"
+  },
+  {
     "id": "wWFIEbp-rJo",
     "title": "Challa (Official Video) Tiger | Singhjeet | G Guri Music | Latest Punjabi Song | 2026",
     "channel": "DAKU x RECORDS ",
@@ -352,11 +392,91 @@
     "category": "punjabi"
   },
   {
-    "id": "jXMbow9VLWI",
-    "title": "Sardaari ( Official Video ) Himmat sandhu | Kahlon | Bhindder Burj | New punjabi Songs 2026",
+    "id": "vbo_WvWqIdo",
+    "title": "Hindostan Pakistan (Official Video) | Kaka Ji | New Punjabi Song 2026",
+    "channel": "Kaka",
+    "thumbnail": "https://i.ytimg.com/vi/vbo_WvWqIdo/hqdefault.jpg",
+    "duration": 216,
+    "category": "punjabi"
+  },
+  {
+    "id": "_ekNTRRW1uc",
+    "title": "Raule (Official Video) Prem Dhillon ft. Iqbal | The Kidd | Brampton Studio | New Punjabi Song 2026",
+    "channel": "Brampton Studio",
+    "thumbnail": "https://i.ytimg.com/vi/_ekNTRRW1uc/hqdefault.jpg",
+    "duration": 128,
+    "category": "punjabi"
+  },
+  {
+    "id": "wFT0bAraYdU",
+    "title": "100 Nonstop Punjabi Hits | New Punjabi Song 2026 | Latest Punjabi Song 2026",
+    "channel": "Speed Records",
+    "thumbnail": "https://i.ytimg.com/vi/wFT0bAraYdU/hqdefault.jpg",
+    "duration": 17234,
+    "category": "punjabi"
+  },
+  {
+    "id": "XO1h5G6xytU",
+    "title": "Daddy Yankee and Diljit Dosanjh - POKITO (Official Music Video)",
+    "channel": "Daddy Yankee and Diljit Dosanjh",
+    "thumbnail": "https://i.ytimg.com/vi/XO1h5G6xytU/hqdefault.jpg",
+    "duration": 248,
+    "category": "punjabi"
+  },
+  {
+    "id": "3_DP8RaOLEo",
+    "title": "Power  ( Official Video ) Himmat sandhu | Kahlon | Nav Dhiman | New punjabi Songs 2026",
     "channel": "Himmat Sandhu",
-    "thumbnail": "https://i.ytimg.com/vi/jXMbow9VLWI/hqdefault.jpg",
-    "duration": 256,
+    "thumbnail": "https://i.ytimg.com/vi/3_DP8RaOLEo/hqdefault.jpg",
+    "duration": 187,
+    "category": "punjabi"
+  },
+  {
+    "id": "qA_doR1lYe8",
+    "title": "2 Peg (Official Music Video) Gulab Sidhu | Kulshan Sandhu | Latest Punjabi Songs 2026",
+    "channel": "Saregama Punjabi",
+    "thumbnail": "https://i.ytimg.com/vi/qA_doR1lYe8/hqdefault.jpg",
+    "duration": 139,
+    "category": "punjabi"
+  },
+  {
+    "id": "IZMqocyWjWQ",
+    "title": "Wang | Ranjit Bawa | Bunty Bains | Desi Crew | New Punjabi Song 2026 | Latest Punjabi Songs 2026",
+    "channel": "Speed Records",
+    "thumbnail": "https://i.ytimg.com/vi/IZMqocyWjWQ/hqdefault.jpg",
+    "duration": 210,
+    "category": "punjabi"
+  },
+  {
+    "id": "vm92MBLZH4U",
+    "title": "Breezy (Official Music Video) Gur Sidhu | Kaptaan | Punjabi Song 2026",
+    "channel": "Brown Town Music",
+    "thumbnail": "https://i.ytimg.com/vi/vm92MBLZH4U/hqdefault.jpg",
+    "duration": 159,
+    "category": "punjabi"
+  },
+  {
+    "id": "zxbDTgRivGI",
+    "title": "GUTS : OFFICIAL VIDEO | AMRIT MAAN | DESI CREW | LATEST PUNJABI SONGS 2026",
+    "channel": "Amrit Maan",
+    "thumbnail": "https://i.ytimg.com/vi/zxbDTgRivGI/hqdefault.jpg",
+    "duration": 171,
+    "category": "punjabi"
+  },
+  {
+    "id": "Zop_i9Ur7JU",
+    "title": "Top Hits 2010-2026 (Mashup) New Punjabi Songs 2026 | Latest Punjabi Songs | Speed Records",
+    "channel": "Speed Records",
+    "thumbnail": "https://i.ytimg.com/vi/Zop_i9Ur7JU/hqdefault.jpg",
+    "duration": 20688,
+    "category": "punjabi"
+  },
+  {
+    "id": "NF3DPpo-EXw",
+    "title": "Varinder Brar- Big Poppa( Official music video) | Latest punjabi songs 2026 | New Punjabi song 2026",
+    "channel": "Varinder Brar",
+    "thumbnail": "https://i.ytimg.com/vi/NF3DPpo-EXw/hqdefault.jpg",
+    "duration": 156,
     "category": "punjabi"
   },
   {
@@ -376,67 +496,51 @@
     "category": "punjabi"
   },
   {
-    "id": "R94997fYF2M",
-    "title": "Caramel - (Official Music Video) Amrinder Gill | Raj Ranjodh | Hazir",
+    "id": "z47bvWeWNfk",
+    "title": "Daur (Official Video) KS Makhan & Karam Brar | New Punjabi Songs 2026 | Latest Punjabi Song",
+    "channel": "KS MAKHAN OFFICIAL",
+    "thumbnail": "https://i.ytimg.com/vi/z47bvWeWNfk/hqdefault.jpg",
+    "duration": 167,
+    "category": "punjabi"
+  },
+  {
+    "id": "1rwq13M0zEw",
+    "title": "TAREEF (MUSIC VIDEO) Surjit Bhullar ft Sudesh Kumari | Latest punjabi songs 2026 | New punjabi songs",
+    "channel": "Motivate Music",
+    "thumbnail": "https://i.ytimg.com/vi/1rwq13M0zEw/hqdefault.jpg",
+    "duration": 189,
+    "category": "punjabi"
+  },
+  {
+    "id": "gYmf-Eqkstw",
+    "title": "Refugee (Official Music Video) Jordan Sandhu | Latest Punjabi Songs 2026",
+    "channel": "Jordan Sandhu",
+    "thumbnail": "https://i.ytimg.com/vi/gYmf-Eqkstw/hqdefault.jpg",
+    "duration": 152,
+    "category": "punjabi"
+  },
+  {
+    "id": "nA0h7RWxpCI",
+    "title": "Waah Waah (Official Video) - Ravinder Grewal | Jay K|New Punjabi Song 2026|Latest Punjabi Songs 2026",
+    "channel": "Tedi Pag Records",
+    "thumbnail": "https://i.ytimg.com/vi/nA0h7RWxpCI/hqdefault.jpg",
+    "duration": 214,
+    "category": "punjabi"
+  },
+  {
+    "id": "0tnbKiLiPt0",
+    "title": "Banere Te - (Official Music Video) Amrinder Gill | Raj Ranjodh | Hazir",
     "channel": "Rhythm Boyz and Amrinder Gill",
-    "thumbnail": "https://i.ytimg.com/vi/R94997fYF2M/hqdefault.jpg",
-    "duration": 132,
+    "thumbnail": "https://i.ytimg.com/vi/0tnbKiLiPt0/hqdefault.jpg",
+    "duration": 162,
     "category": "punjabi"
   },
   {
-    "id": "GOQrZnJ3DnA",
-    "title": "END KARTI (Official Music Video) Sardar Khehra | New Punjabi Songs 2026 | Latest Punjabi Songs 2026",
-    "channel": "Sardar Khehra",
-    "thumbnail": "https://i.ytimg.com/vi/GOQrZnJ3DnA/hqdefault.jpg",
+    "id": "SjUrIDtLoUQ",
+    "title": "Khan Bhaini - Ki Jattiye (Official Video) | New Punjabi Songs 2026",
+    "channel": "Khan Bhaini",
+    "thumbnail": "https://i.ytimg.com/vi/SjUrIDtLoUQ/hqdefault.jpg",
     "duration": 194,
-    "category": "punjabi"
-  },
-  {
-    "id": "wHBn6aVHQkQ",
-    "title": "Built Different (Official Music Video) Saabi Bhinder | Cheetah | New Punjabi Songs 2026",
-    "channel": "Saabi Bhinder",
-    "thumbnail": "https://i.ytimg.com/vi/wHBn6aVHQkQ/hqdefault.jpg",
-    "duration": 196,
-    "category": "punjabi"
-  },
-  {
-    "id": "Zop_i9Ur7JU",
-    "title": "Top Hits 2010-2026 (Mashup) New Punjabi Songs 2026 | Latest Punjabi Songs | Speed Records",
-    "channel": "Speed Records",
-    "thumbnail": "https://i.ytimg.com/vi/Zop_i9Ur7JU/hqdefault.jpg",
-    "duration": 20688,
-    "category": "punjabi"
-  },
-  {
-    "id": "wFT0bAraYdU",
-    "title": "100 Nonstop Punjabi Hits | New Punjabi Song 2026 | Latest Punjabi Song 2026",
-    "channel": "Speed Records",
-    "thumbnail": "https://i.ytimg.com/vi/wFT0bAraYdU/hqdefault.jpg",
-    "duration": 17234,
-    "category": "punjabi"
-  },
-  {
-    "id": "E94byvUpjrU",
-    "title": "2 Peg (Lyrical) | Gulab Sidhu | Kulshan Sandhu | Latest Punjabi Songs 2026",
-    "channel": "Saregama Punjabi",
-    "thumbnail": "https://i.ytimg.com/vi/E94byvUpjrU/hqdefault.jpg",
-    "duration": 138,
-    "category": "punjabi"
-  },
-  {
-    "id": "XO1h5G6xytU",
-    "title": "Daddy Yankee and Diljit Dosanjh - POKITO (Official Music Video)",
-    "channel": "Daddy Yankee and Diljit Dosanjh",
-    "thumbnail": "https://i.ytimg.com/vi/XO1h5G6xytU/hqdefault.jpg",
-    "duration": 248,
-    "category": "punjabi"
-  },
-  {
-    "id": "pLGRaZpNO5Y",
-    "title": "BRABUS (Official Video) Parmish Verma - Harman Brar Ft. Kiran Bajwa | VICTORY LAP",
-    "channel": "Parmish Verma",
-    "thumbnail": "https://i.ytimg.com/vi/pLGRaZpNO5Y/hqdefault.jpg",
-    "duration": 260,
     "category": "punjabi"
   },
   {
@@ -448,43 +552,11 @@
     "category": "punjabi"
   },
   {
-    "id": "bnu_Db3wCv8",
-    "title": "Ammiye (Official Music Video) NIJJAR | Dr Zeus | Autobiography | Latest Punjabi Song 2026",
-    "channel": "Saregama Punjabi and 2 more",
-    "thumbnail": "https://i.ytimg.com/vi/bnu_Db3wCv8/hqdefault.jpg",
-    "duration": 167,
-    "category": "punjabi"
-  },
-  {
-    "id": "NF3DPpo-EXw",
-    "title": "Varinder Brar- Big Poppa( Official music video) | Latest punjabi songs 2026 | New Punjabi song 2026",
-    "channel": "Varinder Brar",
-    "thumbnail": "https://i.ytimg.com/vi/NF3DPpo-EXw/hqdefault.jpg",
-    "duration": 156,
-    "category": "punjabi"
-  },
-  {
-    "id": "Tw5QQsSflYc",
-    "title": "God's Favorite (Official Video) Jordan Sandhu ft. Sultaan | New Music Punjabi 2026",
-    "channel": "Jordan Sandhu",
-    "thumbnail": "https://i.ytimg.com/vi/Tw5QQsSflYc/hqdefault.jpg",
-    "duration": 182,
-    "category": "punjabi"
-  },
-  {
-    "id": "xBHiYwNfriQ",
-    "title": "CHAIN GAWACHA (Official Video) | VARINDER BRAR | Latest Punjabi Songs 2026",
-    "channel": "T-Series Apna Punjab",
-    "thumbnail": "https://i.ytimg.com/vi/xBHiYwNfriQ/hqdefault.jpg",
-    "duration": 176,
-    "category": "punjabi"
-  },
-  {
-    "id": "_NGP0mVcd4k",
-    "title": "KI LAGDA TERA? (Official Video) Khushi Pandher | Savi Nain | Punjabi Song 2026",
-    "channel": "White Hill Music",
-    "thumbnail": "https://i.ytimg.com/vi/_NGP0mVcd4k/hqdefault.jpg",
-    "duration": 164,
+    "id": "jXMbow9VLWI",
+    "title": "Sardaari ( Official Video ) Himmat sandhu | Kahlon | Bhindder Burj | New punjabi Songs 2026",
+    "channel": "Himmat Sandhu",
+    "thumbnail": "https://i.ytimg.com/vi/jXMbow9VLWI/hqdefault.jpg",
+    "duration": 256,
     "category": "punjabi"
   },
   {
@@ -496,19 +568,27 @@
     "category": "punjabi"
   },
   {
-    "id": "QLuVxLSYXbw",
-    "title": "Kali Ray Ban (Official Video) - Surjit Bhullar | Sudesh Kumari | Gaiphy | Latest Punjabi Songs 2026",
-    "channel": "Surjit Bhullar",
-    "thumbnail": "https://i.ytimg.com/vi/QLuVxLSYXbw/hqdefault.jpg",
-    "duration": 181,
+    "id": "qD0pne6-vdE",
+    "title": "Babbu Maan - GANDASI (Official Video) | Latest Punjabi Songs 2026",
+    "channel": "Babbu Maan",
+    "thumbnail": "https://i.ytimg.com/vi/qD0pne6-vdE/hqdefault.jpg",
+    "duration": 226,
     "category": "punjabi"
   },
   {
-    "id": "5eNif_spjg0",
-    "title": "Non Stop Punjabi Wedding Songs (Mashup) | Best Wedding Songs 2024 | Latest Punjabi Songs 2024",
-    "channel": "Speed Records",
-    "thumbnail": "https://i.ytimg.com/vi/5eNif_spjg0/hqdefault.jpg",
-    "duration": 14384,
+    "id": "VsvwgZ40o1g",
+    "title": "Eni Sohni (Official Video) Surjit Bhullar | Gurlej Akhtar | Nixon | Latest Punjabi Songs 2026",
+    "channel": "New Word Records",
+    "thumbnail": "https://i.ytimg.com/vi/VsvwgZ40o1g/hqdefault.jpg",
+    "duration": 192,
+    "category": "punjabi"
+  },
+  {
+    "id": "_NGP0mVcd4k",
+    "title": "KI LAGDA TERA? (Official Video) Khushi Pandher | Savi Nain | Punjabi Song 2026",
+    "channel": "White Hill Music",
+    "thumbnail": "https://i.ytimg.com/vi/_NGP0mVcd4k/hqdefault.jpg",
+    "duration": 164,
     "category": "punjabi"
   },
   {
@@ -520,27 +600,11 @@
     "category": "punjabi"
   },
   {
-    "id": "g-Ij0idc_dk",
-    "title": "Diljit Dosanjh: CASE (Official Video) GHOST",
-    "channel": "Diljit Dosanjh",
-    "thumbnail": "https://i.ytimg.com/vi/g-Ij0idc_dk/hqdefault.jpg",
-    "duration": 136,
-    "category": "punjabi"
-  },
-  {
-    "id": "uK4oTnLcIV4",
-    "title": "Back To Back Hits 2024 | Latest Punjabi Songs 2024 | New Punjabi Songs 2024 | Speed Records",
+    "id": "5eNif_spjg0",
+    "title": "Non Stop Punjabi Wedding Songs (Mashup) | Best Wedding Songs 2024 | Latest Punjabi Songs 2024",
     "channel": "Speed Records",
-    "thumbnail": "https://i.ytimg.com/vi/uK4oTnLcIV4/hqdefault.jpg",
-    "duration": 14503,
-    "category": "punjabi"
-  },
-  {
-    "id": "-oKAgd0gsHE",
-    "title": "Best of Bhangra | Video Jukebox | Latest Punjabi Songs 2020 | Speed Records",
-    "channel": "Speed Records",
-    "thumbnail": "https://i.ytimg.com/vi/-oKAgd0gsHE/hqdefault.jpg",
-    "duration": 1915,
+    "thumbnail": "https://i.ytimg.com/vi/5eNif_spjg0/hqdefault.jpg",
+    "duration": 14384,
     "category": "punjabi"
   },
   {
@@ -552,115 +616,27 @@
     "category": "punjabi"
   },
   {
-    "id": "DHMZ-8sjdSM",
-    "title": "Kali Ainak - Malkit Singh | Official Video | Music Waves | Jay K | Latest Punjabi Songs 2022",
-    "channel": "Music Waves",
-    "thumbnail": "https://i.ytimg.com/vi/DHMZ-8sjdSM/hqdefault.jpg",
-    "duration": 216,
+    "id": "H_94161Oc-k",
+    "title": "Punjabi Mashup  - DJ Hans | Non Stop Bhangra Songs | Latest Punjabi Songs | New Bhangra Mashup",
+    "channel": "Being Punjabi",
+    "thumbnail": "https://i.ytimg.com/vi/H_94161Oc-k/hqdefault.jpg",
+    "duration": 933,
     "category": "punjabi"
   },
   {
-    "id": "uBb8XipQxds",
-    "title": "Lohri Nonstop Mashup 2026 | Latest Punjabi Songs 2026 | New Punjabi Songs 2026",
-    "channel": "Speed Records",
-    "thumbnail": "https://i.ytimg.com/vi/uBb8XipQxds/hqdefault.jpg",
-    "duration": 7533,
-    "category": "punjabi"
-  },
-  {
-    "id": "rFVk4m-fIGk",
-    "title": "DJ Indiana- Forever Bhangra: Ultimate Punjabi Party Hits Mix for Your Celebration🕺💃 Party Essentials",
-    "channel": "DJ Indiana",
-    "thumbnail": "https://i.ytimg.com/vi/rFVk4m-fIGk/hqdefault.jpg",
-    "duration": 3373,
-    "category": "punjabi"
-  },
-  {
-    "id": "6kBkiENmCag",
-    "title": "KOKA GAANI (Official Video) Ranjit Bawa | Bunty Bains | Desi Crew | Kulmeet | New Punjabi Song 2025 ",
-    "channel": "Brand B",
-    "thumbnail": "https://i.ytimg.com/vi/6kBkiENmCag/hqdefault.jpg",
-    "duration": 162,
-    "category": "punjabi"
-  },
-  {
-    "id": "i9ZBe2jMj8E",
-    "title": "WANG - SUKHA | TANU GREWAL | MANNI SANDHU (OFFICIAL VIDEO)",
-    "channel": "Collab Creations and SUKHA",
-    "thumbnail": "https://i.ytimg.com/vi/i9ZBe2jMj8E/hqdefault.jpg",
-    "duration": 143,
-    "category": "punjabi"
-  },
-  {
-    "id": "xEaDL6az8Xs",
-    "title": "Giddha Anthem ( Official Video) Himmat sandhu Ft Navi Brar | Kahlon | New punjabi Songs 2025",
-    "channel": "Himmat Sandhu",
-    "thumbnail": "https://i.ytimg.com/vi/xEaDL6az8Xs/hqdefault.jpg",
-    "duration": 211,
-    "category": "punjabi"
-  },
-  {
-    "id": "7Bzc8BmL2yM",
-    "title": "Non-Stop Punjabi Wedding Party Hits 2026 🔥 Ultimate Sangeet Dance Mix",
-    "channel": "DJ Indiana",
-    "thumbnail": "https://i.ytimg.com/vi/7Bzc8BmL2yM/hqdefault.jpg",
-    "duration": 5276,
-    "category": "punjabi"
-  },
-  {
-    "id": "J1zcfvGPBfg",
-    "title": "Naag | Jazzy B | Sukshinder Shinda | Punjabi Hit Songs | Superhit Punjabi Song",
-    "channel": "Sadda Punjab",
-    "thumbnail": "https://i.ytimg.com/vi/J1zcfvGPBfg/hqdefault.jpg",
-    "duration": 223,
-    "category": "punjabi"
-  },
-  {
-    "id": "t7Orc_AP_s4",
-    "title": "PUNJABI BHANGRA OLD SCHOOL MIX | PUNJABI OLD SONGS | PUNJABI RETRO SONGS | PUNJABI OLD MASHUP",
-    "channel": "DJ RAV UK",
-    "thumbnail": "https://i.ytimg.com/vi/t7Orc_AP_s4/hqdefault.jpg",
-    "duration": 2381,
-    "category": "punjabi"
-  },
-  {
-    "id": "AgwPcL1qgq0",
-    "title": "Sonam Bajwa Song - Allarhan De | Godday Godday Chaa | Tania | Nachattar Gill | Punjabi Lyrical Song",
-    "channel": "Tips Punjabi",
-    "thumbnail": "https://i.ytimg.com/vi/AgwPcL1qgq0/hqdefault.jpg",
-    "duration": 207,
-    "category": "punjabi"
-  },
-  {
-    "id": "q0nEtUtFuQQ",
-    "title": "Kainthe Wala | Bambukat | Ammy Virk | Kaur B | Releasing On 29th July 2016",
-    "channel": "Rhythm Boyz",
-    "thumbnail": "https://i.ytimg.com/vi/q0nEtUtFuQQ/hqdefault.jpg",
-    "duration": 168,
-    "category": "punjabi"
-  },
-  {
-    "id": "hzTg4zPBtDU",
-    "title": "\"3 Peg Sharry Mann\" (Full Video) | Mista Baaz | Parmish Verma | Ravi Raj | Latest Punjabi Songs 2016",
+    "id": "tGiJSnwBwDQ",
+    "title": "Tera Yaar Bolda [Full Song] Surjit Bindrakhia | Phulkari",
     "channel": "T-Series Apna Punjab",
-    "thumbnail": "https://i.ytimg.com/vi/hzTg4zPBtDU/hqdefault.jpg",
-    "duration": 280,
+    "thumbnail": "https://i.ytimg.com/vi/tGiJSnwBwDQ/hqdefault.jpg",
+    "duration": 271,
     "category": "punjabi"
   },
   {
-    "id": "f2Mu2nQmAt0",
-    "title": "DAS JA - DJ SANJ FT. LEHMBER HUSSAINPURI Official Video | Superhit Bhangra Song",
-    "channel": "DJ SANJ OFFICIAL CHANNEL",
-    "thumbnail": "https://i.ytimg.com/vi/f2Mu2nQmAt0/hqdefault.jpg",
-    "duration": 172,
-    "category": "punjabi"
-  },
-  {
-    "id": "ShUIM5b5jVU",
-    "title": "5 Taara (8K Video) Diljit Dosanjh | Latest Punjabi Songs 2026 | New Punjabi Songs | Speed Records",
+    "id": "-oKAgd0gsHE",
+    "title": "Best of Bhangra | Video Jukebox | Latest Punjabi Songs 2020 | Speed Records",
     "channel": "Speed Records",
-    "thumbnail": "https://i.ytimg.com/vi/ShUIM5b5jVU/hqdefault.jpg",
-    "duration": 225,
+    "thumbnail": "https://i.ytimg.com/vi/-oKAgd0gsHE/hqdefault.jpg",
+    "duration": 1915,
     "category": "punjabi"
   },
   {
@@ -672,43 +648,35 @@
     "category": "punjabi"
   },
   {
-    "id": "-6dleqTJs0o",
-    "title": "Minna Minna | Garry Sandhu ft Manpreet Toor ( Punjabi Song 2023 ) Fresh Media Records",
-    "channel": "Fresh Media Records",
-    "thumbnail": "https://i.ytimg.com/vi/-6dleqTJs0o/hqdefault.jpg",
-    "duration": 133,
+    "id": "J1zcfvGPBfg",
+    "title": "Naag | Jazzy B | Sukshinder Shinda | Punjabi Hit Songs | Superhit Punjabi Song",
+    "channel": "Sadda Punjab",
+    "thumbnail": "https://i.ytimg.com/vi/J1zcfvGPBfg/hqdefault.jpg",
+    "duration": 223,
     "category": "punjabi"
   },
   {
-    "id": "-99Z8E1pOrs",
-    "title": "OH Ho Ho Ho | ORIGINAL SONG | Ishq Tera Tadpave | Sukhbir | Original Video",
-    "channel": "Sukhbir",
-    "thumbnail": "https://i.ytimg.com/vi/-99Z8E1pOrs/hqdefault.jpg",
-    "duration": 236,
+    "id": "AgwPcL1qgq0",
+    "title": "Sonam Bajwa Song - Allarhan De | Godday Godday Chaa | Tania | Nachattar Gill | Punjabi Lyrical Song",
+    "channel": "Tips Punjabi",
+    "thumbnail": "https://i.ytimg.com/vi/AgwPcL1qgq0/hqdefault.jpg",
+    "duration": 207,
     "category": "punjabi"
   },
   {
-    "id": "JwSB9gbA2fw",
-    "title": "DHOL JAGEERO DA (OLD CUT) - PANJABI MC FT. MASTER SALEEM (2003)",
-    "channel": "Moviebox Record Label",
-    "thumbnail": "https://i.ytimg.com/vi/JwSB9gbA2fw/hqdefault.jpg",
-    "duration": 198,
+    "id": "xEaDL6az8Xs",
+    "title": "Giddha Anthem ( Official Video) Himmat sandhu Ft Navi Brar | Kahlon | New punjabi Songs 2025",
+    "channel": "Himmat Sandhu",
+    "thumbnail": "https://i.ytimg.com/vi/xEaDL6az8Xs/hqdefault.jpg",
+    "duration": 211,
     "category": "punjabi"
   },
   {
-    "id": "vaAPGs9v_3Y",
-    "title": "40 minute Bhangra Mashup - DJ Hans | Being Punjabi",
-    "channel": "Being Punjabi",
-    "thumbnail": "https://i.ytimg.com/vi/vaAPGs9v_3Y/hqdefault.jpg",
-    "duration": 2285,
-    "category": "punjabi"
-  },
-  {
-    "id": "UTYnBUaGTcU",
-    "title": "Gidha - R Nait (Official Video) | Himanshi Khurana | New Punjabi Bhangra Songs 2026",
-    "channel": "R Nait",
-    "thumbnail": "https://i.ytimg.com/vi/UTYnBUaGTcU/hqdefault.jpg",
-    "duration": 183,
+    "id": "5meceygQZ-s",
+    "title": "Diljit Dosanjh : Morni (Official Music Video) Tru-Skool : Channi Nattan",
+    "channel": "Diljit Dosanjh",
+    "thumbnail": "https://i.ytimg.com/vi/5meceygQZ-s/hqdefault.jpg",
+    "duration": 271,
     "category": "punjabi"
   },
   {
@@ -720,11 +688,139 @@
     "category": "punjabi"
   },
   {
-    "id": "tGiJSnwBwDQ",
-    "title": "Tera Yaar Bolda [Full Song] Surjit Bindrakhia | Phulkari",
-    "channel": "T-Series Apna Punjab",
-    "thumbnail": "https://i.ytimg.com/vi/tGiJSnwBwDQ/hqdefault.jpg",
-    "duration": 271,
+    "id": "vaAPGs9v_3Y",
+    "title": "40 minute Bhangra Mashup - DJ Hans | Being Punjabi",
+    "channel": "Being Punjabi",
+    "thumbnail": "https://i.ytimg.com/vi/vaAPGs9v_3Y/hqdefault.jpg",
+    "duration": 2285,
+    "category": "punjabi"
+  },
+  {
+    "id": "-99Z8E1pOrs",
+    "title": "OH Ho Ho Ho | ORIGINAL SONG | Ishq Tera Tadpave | Sukhbir | Original Video",
+    "channel": "Sukhbir",
+    "thumbnail": "https://i.ytimg.com/vi/-99Z8E1pOrs/hqdefault.jpg",
+    "duration": 236,
+    "category": "punjabi"
+  },
+  {
+    "id": "JSTj9ZPF1-w",
+    "title": "DAS JA MELNE || DJ Sanj FT. Lehmber Hussainpuri || BHANGRAlicious #DasJa #DasJaMelne #Bhangralicious",
+    "channel": "BHANGRAlicious",
+    "thumbnail": "https://i.ytimg.com/vi/JSTj9ZPF1-w/hqdefault.jpg",
+    "duration": 100,
+    "category": "punjabi"
+  },
+  {
+    "id": "i9ZBe2jMj8E",
+    "title": "WANG - SUKHA | TANU GREWAL | MANNI SANDHU (OFFICIAL VIDEO)",
+    "channel": "Collab Creations and SUKHA",
+    "thumbnail": "https://i.ytimg.com/vi/i9ZBe2jMj8E/hqdefault.jpg",
+    "duration": 143,
+    "category": "punjabi"
+  },
+  {
+    "id": "q0nEtUtFuQQ",
+    "title": "Kainthe Wala | Bambukat | Ammy Virk | Kaur B | Releasing On 29th July 2016",
+    "channel": "Rhythm Boyz",
+    "thumbnail": "https://i.ytimg.com/vi/q0nEtUtFuQQ/hqdefault.jpg",
+    "duration": 168,
+    "category": "punjabi"
+  },
+  {
+    "id": "esS2W3jodHM",
+    "title": "Good Luck Charm",
+    "channel": "K.S. Makhan - Topic",
+    "thumbnail": "https://i.ytimg.com/vi/esS2W3jodHM/hqdefault.jpg",
+    "duration": 273,
+    "category": "punjabi"
+  },
+  {
+    "id": "CkRzt_Pyn18",
+    "title": "Raf-Saperra - Morni (Official Lyric Video) | Ikky | Latest Punjabi Songs 2025",
+    "channel": "RAF-SAPERRA",
+    "thumbnail": "https://i.ytimg.com/vi/CkRzt_Pyn18/hqdefault.jpg",
+    "duration": 200,
+    "category": "punjabi"
+  },
+  {
+    "id": "GCDaPpzTPM0",
+    "title": "Ashke Boliyan | Gurshabad | Raj Ranjodh | Jatinder Shah | Rhythm Boyz",
+    "channel": "Rhythm Boyz",
+    "thumbnail": "https://i.ytimg.com/vi/GCDaPpzTPM0/hqdefault.jpg",
+    "duration": 129,
+    "category": "punjabi"
+  },
+  {
+    "id": "tGHtYiwcUrU",
+    "title": "MORNI BHANGRA WORKSHOP | DILJIT DOSANJH | JIMMY FALLON | BHANGRA EMPIRE | EMPIRE STUDIO",
+    "channel": "Bhangra Empire",
+    "thumbnail": "https://i.ytimg.com/vi/tGHtYiwcUrU/hqdefault.jpg",
+    "duration": 522,
+    "category": "punjabi"
+  },
+  {
+    "id": "oe_vBsDbYeY",
+    "title": "Aashiq - PBN ft. Miss Pooja - [OFFICIAL MUSIC VIDEO]",
+    "channel": "LIMITLESSRECORDS",
+    "thumbnail": "https://i.ytimg.com/vi/oe_vBsDbYeY/hqdefault.jpg",
+    "duration": 260,
+    "category": "punjabi"
+  },
+  {
+    "id": "e6U7tQWFrOg",
+    "title": "𝐎𝐥𝐝 𝐏𝐮𝐧𝐣𝐚𝐛𝐢 𝐁𝐚𝐧𝐠𝐞𝐫𝐬 ✨🤌🏻🔥 *𝐨𝐧 𝐞𝐯𝐞𝐫𝐲𝐨𝐧𝐞'𝐬 𝐫𝐞𝐪𝐮𝐞𝐬𝐭* {𝐩𝐭.𝟐} ||(+𝐓𝐢𝐦𝐞𝐬𝐭𝐚𝐦𝐩𝐬)",
+    "channel": "Divine Era",
+    "thumbnail": "https://i.ytimg.com/vi/e6U7tQWFrOg/hqdefault.jpg",
+    "duration": 1315,
+    "category": "punjabi"
+  },
+  {
+    "id": "MFTs4vwVEjU",
+    "title": "Top 10 songs of Diljit Dosanjh | Mashup songs #punjabisong #diljitdosanjh #punjabi #song #songs",
+    "channel": "Metronome Melody ",
+    "thumbnail": "https://i.ytimg.com/vi/MFTs4vwVEjU/hqdefault.jpg",
+    "duration": 1696,
+    "category": "punjabi"
+  },
+  {
+    "id": "-6dleqTJs0o",
+    "title": "Minna Minna | Garry Sandhu ft Manpreet Toor ( Punjabi Song 2023 ) Fresh Media Records",
+    "channel": "Fresh Media Records",
+    "thumbnail": "https://i.ytimg.com/vi/-6dleqTJs0o/hqdefault.jpg",
+    "duration": 133,
+    "category": "punjabi"
+  },
+  {
+    "id": "-z5iacUi24g",
+    "title": "Nakhre (HD Video) | Mankirt Aulakh | New Punjabi Songs 2025 | Punjabi Songs 2025",
+    "channel": "Bhangra Vibes",
+    "thumbnail": "https://i.ytimg.com/vi/-z5iacUi24g/hqdefault.jpg",
+    "duration": 244,
+    "category": "punjabi"
+  },
+  {
+    "id": "Cc2dyB-8TgY",
+    "title": "MORNI REMIX - DJ LISHKARA | DILJIT DOSANJH | CHANNI NATTAN | NEW PUNJABI REMIX SONG 2026 ",
+    "channel": "DEEJAY ENDBOY [BEATZ]",
+    "thumbnail": "https://i.ytimg.com/vi/Cc2dyB-8TgY/hqdefault.jpg",
+    "duration": 211,
+    "category": "punjabi"
+  },
+  {
+    "id": "MQDfrFCrafA",
+    "title": "Fly Karke | Sabba Ft. Pranjal Dahiya & Jasmeen Akhtar | Punjabi Song | Speed Records",
+    "channel": "Speed Records",
+    "thumbnail": "https://i.ytimg.com/vi/MQDfrFCrafA/hqdefault.jpg",
+    "duration": 150,
+    "category": "punjabi"
+  },
+  {
+    "id": "YGxnLB7a4LM",
+    "title": "Bhangra Cover | Medal | Chandra Brar | Mixsingh | UIPSR | BFUHS",
+    "channel": "Radhika Narula",
+    "thumbnail": "https://i.ytimg.com/vi/YGxnLB7a4LM/hqdefault.jpg",
+    "duration": 39,
     "category": "punjabi"
   },
   {
@@ -744,14 +840,6 @@
     "category": "punjabi"
   },
   {
-    "id": "9BO90j5OoAM",
-    "title": "Valentine Romantic Hits | Punjabi Love Songs | Jukebox | Latest Punjabi Songs | Valentine Day Spl.",
-    "channel": "SagaHits",
-    "thumbnail": "https://i.ytimg.com/vi/9BO90j5OoAM/hqdefault.jpg",
-    "duration": 2352,
-    "category": "punjabi"
-  },
-  {
     "id": "E_SbwSe15y0",
     "title": "Ve Haaniyaan - Official Video | Ravi Dubey & Sargun Mehta | Danny | Avvy Sra | Dreamiyata Music",
     "channel": "Dreamiyata Myusic",
@@ -760,11 +848,11 @@
     "category": "punjabi"
   },
   {
-    "id": "US8JUdfxyBg",
-    "title": "Amrinder Gill Romantic Hits (Audio Jukebox) | New Punjabi Song 2026 | Latest Punjabi Songs 2026",
-    "channel": "Touchwood Productions",
-    "thumbnail": "https://i.ytimg.com/vi/US8JUdfxyBg/hqdefault.jpg",
-    "duration": 2387,
+    "id": "9BO90j5OoAM",
+    "title": "Valentine Romantic Hits | Punjabi Love Songs | Jukebox | Latest Punjabi Songs | Valentine Day Spl.",
+    "channel": "SagaHits",
+    "thumbnail": "https://i.ytimg.com/vi/9BO90j5OoAM/hqdefault.jpg",
+    "duration": 2352,
     "category": "punjabi"
   },
   {
@@ -776,51 +864,19 @@
     "category": "punjabi"
   },
   {
+    "id": "RaKIY3Vg-Vg",
+    "title": "Mausam | (Official Video)Kulwant Khang |New PunjabiXSongs 2026 | Ena Sohna Ho NaVe Mausma",
+    "channel": "White studio",
+    "thumbnail": "https://i.ytimg.com/vi/RaKIY3Vg-Vg/hqdefault.jpg",
+    "duration": 197,
+    "category": "punjabi"
+  },
+  {
     "id": "2eliQ_KR8yA",
     "title": "KHAAB | AKHIL | PARMISH VERMA |  PUNJABI SONG 2025 | CROWN RECORDS | LATEST PUNJABI 2025 |",
     "channel": "Crown Records",
     "thumbnail": "https://i.ytimg.com/vi/2eliQ_KR8yA/hqdefault.jpg",
     "duration": 220,
-    "category": "punjabi"
-  },
-  {
-    "id": "ngp3r6ozgPg",
-    "title": "Romantic Punjabi Songs 2024 (Mashup) | New Punjabi Songs 2024 | Latest Punjabi Songs 2024",
-    "channel": "Speed Records",
-    "thumbnail": "https://i.ytimg.com/vi/ngp3r6ozgPg/hqdefault.jpg",
-    "duration": 7755,
-    "category": "punjabi"
-  },
-  {
-    "id": "S115R8T0zRE",
-    "title": "Mera A Ve Tu | Official Video | Prabh Gill | New Punjabi Songs 2026",
-    "channel": "Prabh Gill Music",
-    "thumbnail": "https://i.ytimg.com/vi/S115R8T0zRE/hqdefault.jpg",
-    "duration": 211,
-    "category": "punjabi"
-  },
-  {
-    "id": "Q_cqFVqYEWg",
-    "title": "Sukhaan Sukhde (Official Video) | Jassie Gill | FEENIX | Ammit Creations | Punjabi Song | Love Song",
-    "channel": "Jassie Gill",
-    "thumbnail": "https://i.ytimg.com/vi/Q_cqFVqYEWg/hqdefault.jpg",
-    "duration": 163,
-    "category": "punjabi"
-  },
-  {
-    "id": "rCoPr8UwRMc",
-    "title": "Waalian : Harnoor (Full Song) Gifty | The Kidd | Rubbal GTR | Punjabi Song | JattLife Studios",
-    "channel": "Jatt Life Studios",
-    "thumbnail": "https://i.ytimg.com/vi/rCoPr8UwRMc/hqdefault.jpg",
-    "duration": 223,
-    "category": "punjabi"
-  },
-  {
-    "id": "T9Nrt3RV2hk",
-    "title": "Mehboob Ji (8K Video) Satinder Sartaaj | Neeru Bajwa | Shayar | Latest Punjabi Songs 2026",
-    "channel": "Speed Records",
-    "thumbnail": "https://i.ytimg.com/vi/T9Nrt3RV2hk/hqdefault.jpg",
-    "duration": 243,
     "category": "punjabi"
   },
   {
@@ -832,11 +888,19 @@
     "category": "punjabi"
   },
   {
-    "id": "NCbucQti7Dg",
-    "title": "YOURS - MANI LONGIA | SYNC (OFFICIAL VIDEO)",
-    "channel": "Mani Longia Music",
-    "thumbnail": "https://i.ytimg.com/vi/NCbucQti7Dg/hqdefault.jpg",
-    "duration": 158,
+    "id": "fxA7rFlmmf4",
+    "title": "Dreams - Amber [Official MV] ProdGK - K Million Music - Latest Punjabi Song",
+    "channel": "K Million Music",
+    "thumbnail": "https://i.ytimg.com/vi/fxA7rFlmmf4/hqdefault.jpg",
+    "duration": 165,
+    "category": "punjabi"
+  },
+  {
+    "id": "rCoPr8UwRMc",
+    "title": "Waalian : Harnoor (Full Song) Gifty | The Kidd | Rubbal GTR | Punjabi Song | JattLife Studios",
+    "channel": "Jatt Life Studios",
+    "thumbnail": "https://i.ytimg.com/vi/rCoPr8UwRMc/hqdefault.jpg",
+    "duration": 223,
     "category": "punjabi"
   },
   {
@@ -848,14 +912,6 @@
     "category": "punjabi"
   },
   {
-    "id": "RaKIY3Vg-Vg",
-    "title": "Mausam | (Official Video)Kulwant Khang |New PunjabiXSongs 2026 | Ena Sohna Ho NaVe Mausma",
-    "channel": "White studio",
-    "thumbnail": "https://i.ytimg.com/vi/RaKIY3Vg-Vg/hqdefault.jpg",
-    "duration": 197,
-    "category": "punjabi"
-  },
-  {
     "id": "shGcSPQwAVY",
     "title": "Jinne Saah (Lyrical Video) | Ninja & Jyotica Tangri | Happy Raikoti | Jaidev Kumar | Ishtar Punjabi",
     "channel": "Ishtar Punjabi",
@@ -864,35 +920,27 @@
     "category": "punjabi"
   },
   {
-    "id": "L2tICR1SwjE",
-    "title": "Teriyaan Deedaan (Official Video) | Parmish Verma | Prabh Gill | Latest Punjabi Songs 2023",
-    "channel": "Being Punjabi",
-    "thumbnail": "https://i.ytimg.com/vi/L2tICR1SwjE/hqdefault.jpg",
-    "duration": 196,
+    "id": "CEbB9kdu8ng",
+    "title": "GUZARISH (गुज़ारिश) - SATINDER SARTAAJ | BHUSHAN KUMAR",
+    "channel": "T-Series and 2 more",
+    "thumbnail": "https://i.ytimg.com/vi/CEbB9kdu8ng/hqdefault.jpg",
+    "duration": 291,
     "category": "punjabi"
   },
   {
-    "id": "fxA7rFlmmf4",
-    "title": "Dreams - Amber [Official MV] ProdGK - K Million Music - Latest Punjabi Song",
-    "channel": "K Million Music",
-    "thumbnail": "https://i.ytimg.com/vi/fxA7rFlmmf4/hqdefault.jpg",
-    "duration": 165,
+    "id": "NCbucQti7Dg",
+    "title": "YOURS - MANI LONGIA | SYNC (OFFICIAL VIDEO)",
+    "channel": "Mani Longia Music",
+    "thumbnail": "https://i.ytimg.com/vi/NCbucQti7Dg/hqdefault.jpg",
+    "duration": 158,
     "category": "punjabi"
   },
   {
-    "id": "H-CmTGn0aXY",
-    "title": "Precious (Official Video) Nagii - Uptown Slick - Ikjot - SZN Records",
-    "channel": "SZN RECORDS",
-    "thumbnail": "https://i.ytimg.com/vi/H-CmTGn0aXY/hqdefault.jpg",
-    "duration": 166,
-    "category": "punjabi"
-  },
-  {
-    "id": "kR2Tlxzi5Is",
-    "title": "Tu Jo Mileya | Official Video | Juss x MixSingh | New Punjabi Love Song 2026 | Latest Punjabi Song",
-    "channel": "Times Music",
-    "thumbnail": "https://i.ytimg.com/vi/kR2Tlxzi5Is/hqdefault.jpg",
-    "duration": 179,
+    "id": "S115R8T0zRE",
+    "title": "Mera A Ve Tu | Official Video | Prabh Gill | New Punjabi Songs 2026",
+    "channel": "Prabh Gill Music",
+    "thumbnail": "https://i.ytimg.com/vi/S115R8T0zRE/hqdefault.jpg",
+    "duration": 211,
     "category": "punjabi"
   },
   {
@@ -904,19 +952,67 @@
     "category": "punjabi"
   },
   {
-    "id": "mlb5yBGTTRI",
-    "title": "Narak | Jai Randhhawa | Shehnaaz Gill | Ishqnama | Arvvindr Khaira | B Praak | 24th July",
-    "channel": "Tips Punjabi and 5 more",
-    "thumbnail": "https://i.ytimg.com/vi/mlb5yBGTTRI/hqdefault.jpg",
-    "duration": 264,
+    "id": "j8epGVG9JUY",
+    "title": "Dear Wifey  ( Official Visuals ) Himmat sandhu | Virk Andaaz | Da Future | New punjabi Songs 2026",
+    "channel": "Himmat Sandhu",
+    "thumbnail": "https://i.ytimg.com/vi/j8epGVG9JUY/hqdefault.jpg",
+    "duration": 176,
     "category": "punjabi"
   },
   {
-    "id": "fVkmrA3jqWk",
-    "title": "Socha Vich Tu | Amrinder Gill | Latest Punjabi Songs 2023 | New Punjabi Songs 2023",
-    "channel": "Speed Audio",
-    "thumbnail": "https://i.ytimg.com/vi/fVkmrA3jqWk/hqdefault.jpg",
-    "duration": 271,
+    "id": "L2tICR1SwjE",
+    "title": "Teriyaan Deedaan (Official Video) | Parmish Verma | Prabh Gill | Latest Punjabi Songs 2023",
+    "channel": "Being Punjabi",
+    "thumbnail": "https://i.ytimg.com/vi/L2tICR1SwjE/hqdefault.jpg",
+    "duration": 196,
+    "category": "punjabi"
+  },
+  {
+    "id": "US8JUdfxyBg",
+    "title": "Amrinder Gill Romantic Hits (Audio Jukebox) | New Punjabi Song 2026 | Latest Punjabi Songs 2026",
+    "channel": "Touchwood Productions",
+    "thumbnail": "https://i.ytimg.com/vi/US8JUdfxyBg/hqdefault.jpg",
+    "duration": 2387,
+    "category": "punjabi"
+  },
+  {
+    "id": "ngp3r6ozgPg",
+    "title": "Romantic Punjabi Songs 2024 (Mashup) | New Punjabi Songs 2024 | Latest Punjabi Songs 2024",
+    "channel": "Speed Records",
+    "thumbnail": "https://i.ytimg.com/vi/ngp3r6ozgPg/hqdefault.jpg",
+    "duration": 7755,
+    "category": "punjabi"
+  },
+  {
+    "id": "kR2Tlxzi5Is",
+    "title": "Tu Jo Mileya | Official Video | Juss x MixSingh | New Punjabi Love Song 2026 | Latest Punjabi Song",
+    "channel": "Times Music",
+    "thumbnail": "https://i.ytimg.com/vi/kR2Tlxzi5Is/hqdefault.jpg",
+    "duration": 179,
+    "category": "punjabi"
+  },
+  {
+    "id": "CdE5yrp8pmg",
+    "title": "CAN’T STAY MAD (Official Video) Prem Dhillon | Rass | Heart2Heart",
+    "channel": "Prem Dhillon",
+    "thumbnail": "https://i.ytimg.com/vi/CdE5yrp8pmg/hqdefault.jpg",
+    "duration": 166,
+    "category": "punjabi"
+  },
+  {
+    "id": "r26NGaa-6jI",
+    "title": "Ik Ho Gye (Official MV) Rangle Sardar | New Punjabi Love Song 2026",
+    "channel": "Rangle Sardar",
+    "thumbnail": "https://i.ytimg.com/vi/r26NGaa-6jI/hqdefault.jpg",
+    "duration": 194,
+    "category": "punjabi"
+  },
+  {
+    "id": "T9Nrt3RV2hk",
+    "title": "Mehboob Ji (8K Video) Satinder Sartaaj | Neeru Bajwa | Shayar | Latest Punjabi Songs 2026",
+    "channel": "Speed Records",
+    "thumbnail": "https://i.ytimg.com/vi/T9Nrt3RV2hk/hqdefault.jpg",
+    "duration": 243,
     "category": "punjabi"
   },
   {
@@ -928,19 +1024,19 @@
     "category": "punjabi"
   },
   {
-    "id": "-MQBefJ8U4U",
-    "title": "Pyaar Tere Da Asar (8K Video) Amrinder Gill | Prabh Gill | New Punjabi Songs 2026",
-    "channel": "Speed Records",
-    "thumbnail": "https://i.ytimg.com/vi/-MQBefJ8U4U/hqdefault.jpg",
-    "duration": 148,
+    "id": "fVkmrA3jqWk",
+    "title": "Socha Vich Tu | Amrinder Gill | Latest Punjabi Songs 2023 | New Punjabi Songs 2023",
+    "channel": "Speed Audio",
+    "thumbnail": "https://i.ytimg.com/vi/fVkmrA3jqWk/hqdefault.jpg",
+    "duration": 271,
     "category": "punjabi"
   },
   {
-    "id": "lL9P6vWEy0I",
-    "title": "Punjabi Romantic Songs | Punjabi Love Songs | Valentine's Day Special",
-    "channel": "Tips Punjabi",
-    "thumbnail": "https://i.ytimg.com/vi/lL9P6vWEy0I/hqdefault.jpg",
-    "duration": 1559,
+    "id": "cfv_RSRlSKQ",
+    "title": "Best Punjabi Songs Playlist 🎵 | Punjabi Hits | Audio Jukebox | Latest Punjabi Songs 2026",
+    "channel": "Sidhu Yield",
+    "thumbnail": "https://i.ytimg.com/vi/cfv_RSRlSKQ/hqdefault.jpg",
+    "duration": 1704,
     "category": "punjabi"
   },
   {
@@ -952,51 +1048,27 @@
     "category": "punjabi"
   },
   {
-    "id": "7DQZ3SzaDr4",
-    "title": "Blue Mountain (Official Audio) Cheema Y | Gur Sidhu | Punjabi Song",
-    "channel": "Brown Town Music",
-    "thumbnail": "https://i.ytimg.com/vi/7DQZ3SzaDr4/hqdefault.jpg",
-    "duration": 164,
+    "id": "JvmN3fO7SlI",
+    "title": "Sardool Sikander & Sabar Koti (Nonstop) Jukebox | Latest Punjabi sad Songs 2026 | Jind Bains Remix",
+    "channel": "BHANU MUSIC lover",
+    "thumbnail": "https://i.ytimg.com/vi/JvmN3fO7SlI/hqdefault.jpg",
+    "duration": 2006,
     "category": "punjabi"
   },
   {
-    "id": "G11rit0vIiQ",
-    "title": "Top Punjabi Sad Song | Jukebox | Vital Golden Classic Song | New Punjabi Song 2025",
-    "channel": "Vital Golden Classic Song",
-    "thumbnail": "https://i.ytimg.com/vi/G11rit0vIiQ/hqdefault.jpg",
-    "duration": 2623,
+    "id": "i9I2TujgwyI",
+    "title": "Best of Inder Chahal : Jukebox | Sad Romantic Hit's | Punjabi Songs | Guru Geet Tracks",
+    "channel": "Guru Geet Tracks",
+    "thumbnail": "https://i.ytimg.com/vi/i9I2TujgwyI/hqdefault.jpg",
+    "duration": 1712,
     "category": "punjabi"
   },
   {
-    "id": "rdgJ7c76bNI",
-    "title": "Top 10 Non-Stop Punjabi Sad Songs by Kanth Kaler | Non-Stop Gaane",
-    "channel": "Non-Stop गाने",
-    "thumbnail": "https://i.ytimg.com/vi/rdgJ7c76bNI/hqdefault.jpg",
-    "duration": 1729,
-    "category": "punjabi"
-  },
-  {
-    "id": "rqmUUbWn40c",
-    "title": "Sajjna Je Sambhal Gaya - Prabh Gill | Sad Punjabi Songs",
-    "channel": "Lokdhun Punjabi",
-    "thumbnail": "https://i.ytimg.com/vi/rqmUUbWn40c/hqdefault.jpg",
-    "duration": 191,
-    "category": "punjabi"
-  },
-  {
-    "id": "rmpaItFnKfE",
-    "title": "Bhulya Ki Ae (Official Video) Hustinder | Black Virus | Vintage Records | Punjabi songs",
-    "channel": "Vintage Records",
-    "thumbnail": "https://i.ytimg.com/vi/rmpaItFnKfE/hqdefault.jpg",
-    "duration": 218,
-    "category": "punjabi"
-  },
-  {
-    "id": "85oG7qptPPA",
-    "title": "Bhulliye Kive’n (Official Video) - Satinder Sartaaj | Neeru Bajwa | Shayar | New Punjabi Songs 2024",
-    "channel": "Speed Records",
-    "thumbnail": "https://i.ytimg.com/vi/85oG7qptPPA/hqdefault.jpg",
-    "duration": 256,
+    "id": "4glRQ6mBnT8",
+    "title": "Maye Ni (Full Video) Gulab Sidhu | Ashar | Pooja Singh Rajput| Punjabi songs 2024| Punjabi Songs",
+    "channel": "Red Leaf Music",
+    "thumbnail": "https://i.ytimg.com/vi/4glRQ6mBnT8/hqdefault.jpg",
+    "duration": 230,
     "category": "punjabi"
   },
   {
@@ -1016,6 +1088,38 @@
     "category": "punjabi"
   },
   {
+    "id": "85oG7qptPPA",
+    "title": "Bhulliye Kive’n (Official Video) - Satinder Sartaaj | Neeru Bajwa | Shayar | New Punjabi Songs 2024",
+    "channel": "Speed Records",
+    "thumbnail": "https://i.ytimg.com/vi/85oG7qptPPA/hqdefault.jpg",
+    "duration": 256,
+    "category": "punjabi"
+  },
+  {
+    "id": "rqmUUbWn40c",
+    "title": "Sajjna Je Sambhal Gaya - Prabh Gill | Sad Punjabi Songs",
+    "channel": "Lokdhun Punjabi",
+    "thumbnail": "https://i.ytimg.com/vi/rqmUUbWn40c/hqdefault.jpg",
+    "duration": 191,
+    "category": "punjabi"
+  },
+  {
+    "id": "rmpaItFnKfE",
+    "title": "Bhulya Ki Ae (Official Video) Hustinder | Black Virus | Vintage Records | Punjabi songs",
+    "channel": "Vintage Records",
+    "thumbnail": "https://i.ytimg.com/vi/rmpaItFnKfE/hqdefault.jpg",
+    "duration": 218,
+    "category": "punjabi"
+  },
+  {
+    "id": "yfp2hogCF8A",
+    "title": "Kafan (Official Video) Shahbaaz | Brahm | Taj Yarewala | Latest Punjabi Sad Songs  2026",
+    "channel": "One Take Records",
+    "thumbnail": "https://i.ytimg.com/vi/yfp2hogCF8A/hqdefault.jpg",
+    "duration": 227,
+    "category": "punjabi"
+  },
+  {
     "id": "aGunjhMR2y8",
     "title": "Vichora ne sanu ada ada karta song | Amrinder Gill Songs | New Punjabi Songs | Punjabi Sad Song",
     "channel": "SagaHits",
@@ -1032,11 +1136,19 @@
     "category": "punjabi"
   },
   {
-    "id": "enQuoRciccM",
-    "title": "AADAT (English Subtitles) Ninja | Parmish Verma | Goldboy | Nirmaan | Romantic Songs | Malwa Records",
-    "channel": "Malwa Records",
-    "thumbnail": "https://i.ytimg.com/vi/enQuoRciccM/hqdefault.jpg",
-    "duration": 241,
+    "id": "rdgJ7c76bNI",
+    "title": "Top 10 Non-Stop Punjabi Sad Songs by Kanth Kaler | Non-Stop Gaane",
+    "channel": "Non-Stop गाने",
+    "thumbnail": "https://i.ytimg.com/vi/rdgJ7c76bNI/hqdefault.jpg",
+    "duration": 1729,
+    "category": "punjabi"
+  },
+  {
+    "id": "3X1tNeiz-jI",
+    "title": "KADE TA TU AVENGA | FULL VIDEO | RUNBIR | LATEST PUNJABI SONG  | MUSICREATIONZ STUDIO",
+    "channel": "MUSICREATIONZ STUDIO",
+    "thumbnail": "https://i.ytimg.com/vi/3X1tNeiz-jI/hqdefault.jpg",
+    "duration": 276,
     "category": "punjabi"
   },
   {
@@ -1048,75 +1160,51 @@
     "category": "punjabi"
   },
   {
-    "id": "4glRQ6mBnT8",
-    "title": "Maye Ni (Full Video) Gulab Sidhu | Ashar | Pooja Singh Rajput| Punjabi songs 2024| Punjabi Songs",
-    "channel": "Red Leaf Music",
-    "thumbnail": "https://i.ytimg.com/vi/4glRQ6mBnT8/hqdefault.jpg",
-    "duration": 230,
-    "category": "punjabi"
-  },
-  {
-    "id": "yfp2hogCF8A",
-    "title": "Kafan (Official Video) Shahbaaz | Brahm | Taj Yarewala | Latest Punjabi Sad Songs  2026",
-    "channel": "One Take Records",
-    "thumbnail": "https://i.ytimg.com/vi/yfp2hogCF8A/hqdefault.jpg",
-    "duration": 227,
-    "category": "punjabi"
-  },
-  {
-    "id": "6f2DkOyhyk4",
-    "title": "Na Miliye - Arjan Dhillon | Mxrci | Arjan Dhillon Sad Song | Latest Punjabi Songs 2026",
-    "channel": "Arjan Unplugged",
-    "thumbnail": "https://i.ytimg.com/vi/6f2DkOyhyk4/hqdefault.jpg",
-    "duration": 1576,
-    "category": "punjabi"
-  },
-  {
-    "id": "K48_oYUhsLQ",
-    "title": "Tutte Dil (Official Video) Armaan Bedil | Ft Raashi Sood| Sara Gurpal| Latest Punjabi Song 2026",
-    "channel": "Bhangra Vibes",
-    "thumbnail": "https://i.ytimg.com/vi/K48_oYUhsLQ/hqdefault.jpg",
-    "duration": 232,
-    "category": "punjabi"
-  },
-  {
-    "id": "i33gqSrwjak",
-    "title": "Khair - Nirvair Pannu (Official Song) Jassi X | Juke Dock",
-    "channel": "Juke Dock",
-    "thumbnail": "https://i.ytimg.com/vi/i33gqSrwjak/hqdefault.jpg",
-    "duration": 180,
-    "category": "punjabi"
-  },
-  {
-    "id": "8IBYLfnaDJk",
-    "title": "Chit Ni Lagda (Official Video) Hustinder | Nostalgia | Tdot Records | Latest Punjabi Song 2025",
-    "channel": "Tdot Records",
-    "thumbnail": "https://i.ytimg.com/vi/8IBYLfnaDJk/hqdefault.jpg",
-    "duration": 292,
-    "category": "punjabi"
-  },
-  {
-    "id": "ZOFfPGIAwtw",
-    "title": "Chup (Music Video) - Surjit Bhullar | Sudesh Kumari | Mista Baaz |  Latest Punjabi Songs 2025",
-    "channel": "Surjit Bhullar",
-    "thumbnail": "https://i.ytimg.com/vi/ZOFfPGIAwtw/hqdefault.jpg",
-    "duration": 254,
-    "category": "punjabi"
-  },
-  {
-    "id": "jynMDYYFB9I",
-    "title": "Hauli Hauli Bhul Javange Tainu Sohneya Yaara Ve  | Sanam Parowal - Sad Love Story - Punjabi Songs",
-    "channel": "Lokdhun Punjabi",
-    "thumbnail": "https://i.ytimg.com/vi/jynMDYYFB9I/hqdefault.jpg",
-    "duration": 249,
-    "category": "punjabi"
-  },
-  {
     "id": "pSZ85cz5Sjo",
     "title": "Dila Ve (HD Video) Gur Sidhu Ft Jassa Dhillon | Punjabi Song",
     "channel": "Brown Town Music",
     "thumbnail": "https://i.ytimg.com/vi/pSZ85cz5Sjo/hqdefault.jpg",
     "duration": 266,
+    "category": "punjabi"
+  },
+  {
+    "id": "enQuoRciccM",
+    "title": "AADAT (English Subtitles) Ninja | Parmish Verma | Goldboy | Nirmaan | Romantic Songs | Malwa Records",
+    "channel": "Malwa Records",
+    "thumbnail": "https://i.ytimg.com/vi/enQuoRciccM/hqdefault.jpg",
+    "duration": 241,
+    "category": "punjabi"
+  },
+  {
+    "id": "G11rit0vIiQ",
+    "title": "Top Punjabi Sad Song | Jukebox | Vital Golden Classic Song | New Punjabi Song 2025",
+    "channel": "Vital Golden Classic Song",
+    "thumbnail": "https://i.ytimg.com/vi/G11rit0vIiQ/hqdefault.jpg",
+    "duration": 2623,
+    "category": "punjabi"
+  },
+  {
+    "id": "2VlRiehUhzY",
+    "title": "Mano Lath Na Jayi ( Full Song) Navjeet | Goldboy | Latest Punjabi Songs 2019",
+    "channel": "T-Series Apna Punjab",
+    "thumbnail": "https://i.ytimg.com/vi/2VlRiehUhzY/hqdefault.jpg",
+    "duration": 318,
+    "category": "punjabi"
+  },
+  {
+    "id": "tszWK7Xxw_4",
+    "title": "Sukoon - Karan Sandhawalia | JT Beats | Yaar Jigree Kasooti Degree - S2 | Latest Punjabi Song 2020",
+    "channel": "Troll Punjabi and Karan Sandhawalia",
+    "thumbnail": "https://i.ytimg.com/vi/tszWK7Xxw_4/hqdefault.jpg",
+    "duration": 304,
+    "category": "punjabi"
+  },
+  {
+    "id": "kBRGyXyX-zE",
+    "title": "NIMRAT KHAIRA : Supna Laavan Da (Full Song) Preet Hundal",
+    "channel": "Ishtar Punjabi",
+    "thumbnail": "https://i.ytimg.com/vi/kBRGyXyX-zE/hqdefault.jpg",
+    "duration": 242,
     "category": "punjabi"
   }
 ]
