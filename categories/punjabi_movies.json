@@ -1,50 +1,10 @@
 [
   {
-    "id": "lcbXedto7Vo",
-    "title": "Chal Mera Putt 4 | Latest Punjabi Movie |  Nasir Chinyoti & Amrinder Gill | Punjabi Comedy Movie",
-    "channel": "AH Movies",
-    "thumbnail": "https://i.ytimg.com/vi/lcbXedto7Vo/hqdefault.jpg",
-    "duration": 7260,
-    "category": "punjabi_movies"
-  },
-  {
-    "id": "ovPRYvgq_0w",
-    "title": "Bajre da sitta full HD Punjabi movie | Ammy Virk | Tania | noor Chahal | ",
-    "channel": "PUNJABI world",
-    "thumbnail": "https://i.ytimg.com/vi/ovPRYvgq_0w/hqdefault.jpg",
-    "duration": 6756,
-    "category": "punjabi_movies"
-  },
-  {
     "id": "hjWt9ZuBhRQ",
     "title": "Shooter Full Movie | Jayy Randhawa - Vadda Grewal - Punjabi Movie - Geet MP3",
     "channel": "Geet MP3 Movies",
     "thumbnail": "https://i.ytimg.com/vi/hjWt9ZuBhRQ/hqdefault.jpg",
     "duration": 8617,
-    "category": "punjabi_movies"
-  },
-  {
-    "id": "w1NKZJdAvGw",
-    "title": "PHAPHEY KUTTNIYAN  (Full Movie) | Neeru Bajwa | Tania | New Punjabi Movie 2026 | Lokdhun Punjabi",
-    "channel": "Lokdhun Punjabi",
-    "thumbnail": "https://i.ytimg.com/vi/w1NKZJdAvGw/hqdefault.jpg",
-    "duration": 7191,
-    "category": "punjabi_movies"
-  },
-  {
-    "id": "yVWTZJlzwGg",
-    "title": "Sajjan Singh Rangroot (Full Movie) | Diljit Dosanjh | Yograj Singh | New Punjabi Movie 2026",
-    "channel": "Speed Records Entertainment",
-    "thumbnail": "https://i.ytimg.com/vi/yVWTZJlzwGg/hqdefault.jpg",
-    "duration": 6447,
-    "category": "punjabi_movies"
-  },
-  {
-    "id": "1HFC09ULFM0",
-    "title": "𝐏𝐮𝐚𝐚𝐝𝐚 (ਪੁਆੜਾ) - New Punjabi 𝐂𝐨𝐦𝐞𝐝𝐲 Full Movie - 𝑨𝒎𝒎𝒚 𝑽𝒊𝒓𝒌, 𝑺𝒐𝒏𝒂𝒎 𝑩𝒂𝒋𝒘𝒂, 𝐻𝘢𝑟𝘥𝑒𝘦𝑝 𝐺𝘪𝑙𝘭, 𝐴𝘯𝑖𝘵𝑎 𝐷𝘦𝑣𝘨𝑎𝘯",
-    "channel": "Zee Movies Punjabi",
-    "thumbnail": "https://i.ytimg.com/vi/1HFC09ULFM0/hqdefault.jpg",
-    "duration": 7373,
     "category": "punjabi_movies"
   },
   {
@@ -56,11 +16,51 @@
     "category": "punjabi_movies"
   },
   {
+    "id": "w1NKZJdAvGw",
+    "title": "PHAPHEY KUTTNIYAN  (Full Movie) | Neeru Bajwa | Tania | New Punjabi Movie 2026 | Lokdhun Punjabi",
+    "channel": "Lokdhun Punjabi",
+    "thumbnail": "https://i.ytimg.com/vi/w1NKZJdAvGw/hqdefault.jpg",
+    "duration": 7191,
+    "category": "punjabi_movies"
+  },
+  {
+    "id": "A2vcDRAdf5I",
+    "title": "Angrej Full Movie (HD) | Amrinder Gill | Aditi Sharma | Sargun Mehta|Superhit Punjabi Movies",
+    "channel": "Rhythm Boyz",
+    "thumbnail": "https://i.ytimg.com/vi/A2vcDRAdf5I/hqdefault.jpg",
+    "duration": 7910,
+    "category": "punjabi_movies"
+  },
+  {
+    "id": "jmC1K6PvE6k",
+    "title": "BADNAAM - Full Punjabi Movie 2025 | Jai Randhawa, Jasmin Bhasin, Nikki Tamboli | Action Movie",
+    "channel": "Nova Movies Hindi",
+    "thumbnail": "https://i.ytimg.com/vi/jmC1K6PvE6k/hqdefault.jpg",
+    "duration": 9899,
+    "category": "punjabi_movies"
+  },
+  {
+    "id": "lcbXedto7Vo",
+    "title": "Chal Mera Putt 4 | Latest Punjabi Movie |  Nasir Chinyoti & Amrinder Gill | Punjabi Comedy Movie",
+    "channel": "AH Movies",
+    "thumbnail": "https://i.ytimg.com/vi/lcbXedto7Vo/hqdefault.jpg",
+    "duration": 7260,
+    "category": "punjabi_movies"
+  },
+  {
     "id": "l7E0kTvARsA",
     "title": "Golak Bugni Bank Te Batua Full Movie (HD) | Harish Verma | Simi Chahal | Superhit Punjabi Movies",
     "channel": "Rhythm Boyz",
     "thumbnail": "https://i.ytimg.com/vi/l7E0kTvARsA/hqdefault.jpg",
     "duration": 7726,
+    "category": "punjabi_movies"
+  },
+  {
+    "id": "ovPRYvgq_0w",
+    "title": "Bajre da sitta full HD Punjabi movie | Ammy Virk | Tania | noor Chahal | ",
+    "channel": "PUNJABI world",
+    "thumbnail": "https://i.ytimg.com/vi/ovPRYvgq_0w/hqdefault.jpg",
+    "duration": 6756,
     "category": "punjabi_movies"
   },
   {
@@ -80,6 +80,14 @@
     "category": "punjabi_movies"
   },
   {
+    "id": "Wm4MoZKvHJE",
+    "title": "Boo Main Dargi (Full Movie) | New Punjabi Movie 2026 | Isha Rikhi | Yograj Singh | Karamjit Anmol",
+    "channel": "Stellar Studios",
+    "thumbnail": "https://i.ytimg.com/vi/Wm4MoZKvHJE/hqdefault.jpg",
+    "duration": 6470,
+    "category": "punjabi_movies"
+  },
+  {
     "id": "G3D_YvzTdqY",
     "title": "Mr. & Mrs. 420 Return full movie (2018) in punjabi Jassi gill movie New punjabi movie Comedy movie ",
     "channel": "sumit.chaudhary.",
@@ -88,27 +96,11 @@
     "category": "punjabi_movies"
   },
   {
-    "id": "A2vcDRAdf5I",
-    "title": "Angrej Full Movie (HD) | Amrinder Gill | Aditi Sharma | Sargun Mehta|Superhit Punjabi Movies",
-    "channel": "Rhythm Boyz",
-    "thumbnail": "https://i.ytimg.com/vi/A2vcDRAdf5I/hqdefault.jpg",
-    "duration": 7910,
-    "category": "punjabi_movies"
-  },
-  {
-    "id": "LrzqAiSljdQ",
-    "title": "Chudail Oye - Ammy Virk & Sonam Bajwa | New Punjabi Comedy Movie 2026 | Full Punjabi Movie",
-    "channel": "Preme Films",
-    "thumbnail": "https://i.ytimg.com/vi/LrzqAiSljdQ/hqdefault.jpg",
-    "duration": 5028,
-    "category": "punjabi_movies"
-  },
-  {
-    "id": "-A_TgcXohoY",
-    "title": "Cycle 2 Full Movie | Ammy Virk | Simi Chahal | Gurpreet | New Superhit Punjabi Full Comedy Movies",
-    "channel": "Miniplex Screen",
-    "thumbnail": "https://i.ytimg.com/vi/-A_TgcXohoY/hqdefault.jpg",
-    "duration": 6799,
+    "id": "1xC3sTsyi7s",
+    "title": "Tabaah Full Movie | Parmish Verma | Wamiqa Gabbi | Punjabi Movies | Latest Punjabi Movies",
+    "channel": "Pollywood Movies PB",
+    "thumbnail": "https://i.ytimg.com/vi/1xC3sTsyi7s/hqdefault.jpg",
+    "duration": 6442,
     "category": "punjabi_movies"
   },
   {
@@ -120,35 +112,43 @@
     "category": "punjabi_movies"
   },
   {
-    "id": "oOsQ1N7o9Gc",
-    "title": "Singh vs kaur |  Punjabi Full Movie | Punjabi Movie",
-    "channel": "Lokdhun Movies",
-    "thumbnail": "https://i.ytimg.com/vi/oOsQ1N7o9Gc/hqdefault.jpg",
-    "duration": 8186,
+    "id": "UKvSfuyDxAA",
+    "title": "Saukan Saukane Full Movie | Ammy Virk | Sargun Mehta | Nimrat Khaira | Latest Punjabi Movie 2026",
+    "channel": "Ammyvirk_Diaries",
+    "thumbnail": "https://i.ytimg.com/vi/UKvSfuyDxAA/hqdefault.jpg",
+    "duration": 7703,
     "category": "punjabi_movies"
   },
   {
-    "id": "zomBqjlbPV4",
-    "title": "Dil Diyan Gallan (Full Movie) | Parmish Verma | Wamiqa Gabbi | Punjabi Movie 2026",
-    "channel": "Speed Records Entertainment",
-    "thumbnail": "https://i.ytimg.com/vi/zomBqjlbPV4/hqdefault.jpg",
-    "duration": 6076,
+    "id": "1HFC09ULFM0",
+    "title": "𝐏𝐮𝐚𝐚𝐝𝐚 (ਪੁਆੜਾ) - New Punjabi 𝐂𝐨𝐦𝐞𝐝𝐲 Full Movie - 𝑨𝒎𝒎𝒚 𝑽𝒊𝒓𝒌, 𝑺𝒐𝒏𝒂𝒎 𝑩𝒂𝒋𝒘𝒂, 𝐻𝘢𝑟𝘥𝑒𝘦𝑝 𝐺𝘪𝑙𝘭, 𝐴𝘯𝑖𝘵𝑎 𝐷𝘦𝑣𝘨𝑎𝘯",
+    "channel": "Zee Movies Punjabi",
+    "thumbnail": "https://i.ytimg.com/vi/1HFC09ULFM0/hqdefault.jpg",
+    "duration": 7373,
     "category": "punjabi_movies"
   },
   {
-    "id": "KfJCb0FwyIk",
-    "title": "Shaunki Sardar | Full Punjabi Movie | Babbu Maan | Guru Randhawa | Guggu Gill | Action Crime Drama",
+    "id": "4OKmSQdKXm8",
+    "title": "KRAZZY TABBAR | Punjabi Full Movie | Harish Verma | Jaswinder Bhalla | Latest Punjabi Comedy Movie",
+    "channel": "Globe Music",
+    "thumbnail": "https://i.ytimg.com/vi/4OKmSQdKXm8/hqdefault.jpg",
+    "duration": 5905,
+    "category": "punjabi_movies"
+  },
+  {
+    "id": "HjHNo-qpy_s",
+    "title": "FURLOW (Full Movie) Gurpreet Ghuggi | Love Gill | Honey Mattu | Latest Punjabi Comedy Movie 2026",
+    "channel": "Ghuggi Junction",
+    "thumbnail": "https://i.ytimg.com/vi/HjHNo-qpy_s/hqdefault.jpg",
+    "duration": 7528,
+    "category": "punjabi_movies"
+  },
+  {
+    "id": "hY0mZs8u3zY",
+    "title": "Ni Main Sass Kuttni (Full Movie) | Punjabi Comedy Film | Mehtab Virk | Gurpreet Ghuggi | Tanvi Nagi",
     "channel": "Yellow Music",
-    "thumbnail": "https://i.ytimg.com/vi/KfJCb0FwyIk/hqdefault.jpg",
-    "duration": 8160,
-    "category": "punjabi_movies"
-  },
-  {
-    "id": "M9o-2xU4RIw",
-    "title": "2027/ Kaka Ji Full Movie | Punjabi Romantic Action Drama | Indian Punjabi Movie | Best Punjabi Movie",
-    "channel": "Ali Malik Az",
-    "thumbnail": "https://i.ytimg.com/vi/M9o-2xU4RIw/hqdefault.jpg",
-    "duration": 7231,
+    "thumbnail": "https://i.ytimg.com/vi/hY0mZs8u3zY/hqdefault.jpg",
+    "duration": 6651,
     "category": "punjabi_movies"
   },
   {
@@ -160,27 +160,11 @@
     "category": "punjabi_movies"
   },
   {
-    "id": "IDvWt1QBQn4",
-    "title": "Chal Mera Putt 3 | Try Not to Laugh 🤣 | Punjabi Movies |  Amrinder Gill & Nasir Chinyoti | Comedy",
-    "channel": "Chaupal Mini",
-    "thumbnail": "https://i.ytimg.com/vi/IDvWt1QBQn4/hqdefault.jpg",
-    "duration": 1082,
-    "category": "punjabi_movies"
-  },
-  {
-    "id": "mOukvidLEjA",
-    "title": "Lutt Mubarak (Official Trailer) | New Punjabi Movie | Harish Verma | Kanika Mann | 03 Dec | KableOne",
-    "channel": "KableOne",
-    "thumbnail": "https://i.ytimg.com/vi/mOukvidLEjA/hqdefault.jpg",
-    "duration": 163,
-    "category": "punjabi_movies"
-  },
-  {
-    "id": "vTQ5UW1DcwQ",
-    "title": "TOONA (Sorcery) (Movie Teaser) : Pukhraj Bhalla | Nisha Bano | Hobby Dhaliwal, Rupinder Rupi, Hon...",
-    "channel": "DIGIAURA PICTURES",
-    "thumbnail": "https://i.ytimg.com/vi/vTQ5UW1DcwQ/hqdefault.jpg",
-    "duration": 58,
+    "id": "Vv_q4UYO-GY",
+    "title": "PRETA - Official Trailer | Fear Has a New Name | Coming This January | KableOne Original",
+    "channel": "SagaHits",
+    "thumbnail": "https://i.ytimg.com/vi/Vv_q4UYO-GY/hqdefault.jpg",
+    "duration": 174,
     "category": "punjabi_movies"
   },
   {
@@ -192,19 +176,11 @@
     "category": "punjabi_movies"
   },
   {
-    "id": "LwZHtMJptYo",
-    "title": "Tabbar Online (Official Trailer) | New Punjabi Movie 2026 | Family Comedy | Shugli Jugli",
-    "channel": "Omjee Punjabi and SHUGLI JUGLI CHANNEL",
-    "thumbnail": "https://i.ytimg.com/vi/LwZHtMJptYo/hqdefault.jpg",
-    "duration": 132,
-    "category": "punjabi_movies"
-  },
-  {
-    "id": "C-Gg9-SA-M4",
-    "title": "THAAPI (Trailer) | Neeru Bajwa | Sunny Singh | Jagdeep Warring | Amanpreet Singh | In Cinemas 16 Oct",
-    "channel": "Smarters Films",
-    "thumbnail": "https://i.ytimg.com/vi/C-Gg9-SA-M4/hqdefault.jpg",
-    "duration": 176,
+    "id": "DXCrblVs43k",
+    "title": "Sarpanch | Official Trailer | Dev Kharoud | Jasmin Bajwa | Sarbjit | Gurbaz | Dakssh | Rel 10th July",
+    "channel": "Yellow Music",
+    "thumbnail": "https://i.ytimg.com/vi/DXCrblVs43k/hqdefault.jpg",
+    "duration": 171,
     "category": "punjabi_movies"
   },
   {
@@ -216,11 +192,27 @@
     "category": "punjabi_movies"
   },
   {
+    "id": "mOukvidLEjA",
+    "title": "Lutt Mubarak (Official Trailer) | New Punjabi Movie | Harish Verma | Kanika Mann | 03 Dec | KableOne",
+    "channel": "KableOne",
+    "thumbnail": "https://i.ytimg.com/vi/mOukvidLEjA/hqdefault.jpg",
+    "duration": 163,
+    "category": "punjabi_movies"
+  },
+  {
     "id": "9PZN30QAmL8",
     "title": "TUTT PAINI ENGLISH NE (Official Trailer) Simi Chahal | Satvinder Singh | Mandy Takhar",
     "channel": "Eiffle Studioz and Sound Box",
     "thumbnail": "https://i.ytimg.com/vi/9PZN30QAmL8/hqdefault.jpg",
     "duration": 177,
+    "category": "punjabi_movies"
+  },
+  {
+    "id": "LwZHtMJptYo",
+    "title": "Tabbar Online (Official Trailer) | New Punjabi Movie 2026 | Family Comedy | Shugli Jugli",
+    "channel": "Omjee Punjabi and SHUGLI JUGLI CHANNEL",
+    "thumbnail": "https://i.ytimg.com/vi/LwZHtMJptYo/hqdefault.jpg",
+    "duration": 132,
     "category": "punjabi_movies"
   },
   {
@@ -240,6 +232,14 @@
     "category": "punjabi_movies"
   },
   {
+    "id": "AZbGUiRKDCE",
+    "title": "BN SHARMA Best Comedy scenes | Best Punjabi Scene | Punjabi Comedy Clip | Non Stop Comedy",
+    "channel": "White Hill Entertainment",
+    "thumbnail": "https://i.ytimg.com/vi/AZbGUiRKDCE/hqdefault.jpg",
+    "duration": 1151,
+    "category": "punjabi_movies"
+  },
+  {
     "id": "EjVXbMgVttc",
     "title": "Lutt Mubarak | New Punjabi Movie Trailer | Harish Verma | Kanika Mann | In Cinema 25 SEPT",
     "channel": "SagaHits",
@@ -248,27 +248,27 @@
     "category": "punjabi_movies"
   },
   {
-    "id": "C0qFKutVawU",
-    "title": "Nothing But Fun - Trailer | Akshay Kumar | Raashii Khanna | Vidya Balan",
-    "channel": "Universal Pan Studio",
-    "thumbnail": "https://i.ytimg.com/vi/C0qFKutVawU/hqdefault.jpg",
-    "duration": 64,
+    "id": "IDvWt1QBQn4",
+    "title": "Chal Mera Putt 3 | Try Not to Laugh 🤣 | Punjabi Movies |  Amrinder Gill & Nasir Chinyoti | Comedy",
+    "channel": "Chaupal Mini",
+    "thumbnail": "https://i.ytimg.com/vi/IDvWt1QBQn4/hqdefault.jpg",
+    "duration": 1082,
     "category": "punjabi_movies"
   },
   {
-    "id": "OtQNHTCh9J4",
-    "title": "Sunny Deol ਦੀ ਕਮਰ ਚ ਦਰਦ ਸਾਡਾ ਹੀ ਦਿੱਤਾ ਹੋਇਆ ਆ - Warning Punjabi Movie Scene Prince Kanwaljit Singh",
-    "channel": "Punjabi Hits",
-    "thumbnail": "https://i.ytimg.com/vi/OtQNHTCh9J4/hqdefault.jpg",
-    "duration": 407,
+    "id": "wHVQRfiP038",
+    "title": "PRETA - Trailer Out Now | Movie Coming This January | KableOne lWritten & Directed by Vishal Kaushik",
+    "channel": "RDK Movies",
+    "thumbnail": "https://i.ytimg.com/vi/wHVQRfiP038/hqdefault.jpg",
+    "duration": 174,
     "category": "punjabi_movies"
   },
   {
-    "id": "uND1I29VL6E",
-    "title": "New Comedy Punjabi movie | Oye Bhole Oye 2 releasing on Chaupal | Jagjeet Sandhu, Amar Amby",
-    "channel": "Chaupal Punjabi",
-    "thumbnail": "https://i.ytimg.com/vi/uND1I29VL6E/hqdefault.jpg",
-    "duration": 543,
+    "id": "2BqYGcHXLCM",
+    "title": "Judaa ( Official Trailer ) Gulab Sidhu | Jasmine Bhasin | New Punjabi Movie 2026 | In Cinemas 21 Aug",
+    "channel": "Gulab Sidhu Music",
+    "thumbnail": "https://i.ytimg.com/vi/2BqYGcHXLCM/hqdefault.jpg",
+    "duration": 160,
     "category": "punjabi_movies"
   },
   {
@@ -280,19 +280,11 @@
     "category": "punjabi_movies"
   },
   {
-    "id": "gVYQ9pDOp1c",
-    "title": "Shubh Full Punjabi Movie | Diljit Dosanjh, Sargun Mehta | Punjabi Blockbuster Suspense Full Movie",
-    "channel": "RoyalFrame Cinema  ",
-    "thumbnail": "https://i.ytimg.com/vi/gVYQ9pDOp1c/hqdefault.jpg",
-    "duration": 6807,
-    "category": "punjabi_movies"
-  },
-  {
-    "id": "z6gpiVQVvN0",
-    "title": "Fakira Full Movie | Jayy Randhawa & Isha Malviya | New Punjabi Movie 2026",
-    "channel": "Punjabi Push Cinema",
-    "thumbnail": "https://i.ytimg.com/vi/z6gpiVQVvN0/hqdefault.jpg",
-    "duration": 5269,
+    "id": "laBY_-wJdJI",
+    "title": "RABB DA RADIO- 3 | Full Movie 2026 | Tarsem Jassar,  Nimrat Khaira | Punjabi Movie 2026",
+    "channel": "TUFFAIL",
+    "thumbnail": "https://i.ytimg.com/vi/laBY_-wJdJI/hqdefault.jpg",
+    "duration": 7441,
     "category": "punjabi_movies"
   },
   {
@@ -304,51 +296,35 @@
     "category": "punjabi_movies"
   },
   {
-    "id": "laBY_-wJdJI",
-    "title": "RABB DA RADIO- 3 | Full Movie 2026 | Tarsem Jassar,  Nimrat Khaira | Punjabi Movie 2026",
-    "channel": "TUFFAIL",
-    "thumbnail": "https://i.ytimg.com/vi/laBY_-wJdJI/hqdefault.jpg",
-    "duration": 7441,
+    "id": "gVYQ9pDOp1c",
+    "title": "Shubh Full Punjabi Movie | Diljit Dosanjh, Sargun Mehta | Punjabi Blockbuster Suspense Full Movie",
+    "channel": "RoyalFrame Cinema  ",
+    "thumbnail": "https://i.ytimg.com/vi/gVYQ9pDOp1c/hqdefault.jpg",
+    "duration": 6807,
     "category": "punjabi_movies"
   },
   {
-    "id": "p4yB9Pp4QPc",
-    "title": "Haye Main Lutti Gayi | Gippy Grewal & Neeru Bajwa | New Punjabi Comedy Movie 2026",
+    "id": "aPZ4fUD5m4s",
+    "title": "Judaa ( Full Movie ) Gulab Sidhu | Jasmine Bhasin | New Punjabi Movie 2026 | New Movie",
+    "channel": "New Movie Adda ",
+    "thumbnail": "https://i.ytimg.com/vi/aPZ4fUD5m4s/hqdefault.jpg",
+    "duration": 5975,
+    "category": "punjabi_movies"
+  },
+  {
+    "id": "z6gpiVQVvN0",
+    "title": "Fakira Full Movie | Jayy Randhawa & Isha Malviya | New Punjabi Movie 2026",
     "channel": "Punjabi Push Cinema",
-    "thumbnail": "https://i.ytimg.com/vi/p4yB9Pp4QPc/hqdefault.jpg",
-    "duration": 6364,
+    "thumbnail": "https://i.ytimg.com/vi/z6gpiVQVvN0/hqdefault.jpg",
+    "duration": 5269,
     "category": "punjabi_movies"
   },
   {
-    "id": "i41qPBIv1PA",
-    "title": "Pagga Wale Munde (Best Comedy ) | Best Punjabi Movie 2026 | Diljit Dosanjh | Neeru Bajwa",
-    "channel": "Movie Magic",
-    "thumbnail": "https://i.ytimg.com/vi/i41qPBIv1PA/hqdefault.jpg",
-    "duration": 7514,
-    "category": "punjabi_movies"
-  },
-  {
-    "id": "_LRiw2maXU4",
-    "title": "New Punjabi Comedy Movie 2026 | Full HD Movie | Latest Punjabi Movie | Superhit Comedy Film #comedy",
-    "channel": "Lokdhun Virsa",
-    "thumbnail": "https://i.ytimg.com/vi/_LRiw2maXU4/hqdefault.jpg",
-    "duration": 6333,
-    "category": "punjabi_movies"
-  },
-  {
-    "id": "-_OxtYbWgyA",
-    "title": "Panchhi Full Movie | Latest Punjabi Movies 2026 | Prince Kanwaljit",
-    "channel": "AH Movies",
-    "thumbnail": "https://i.ytimg.com/vi/-_OxtYbWgyA/hqdefault.jpg",
-    "duration": 4357,
-    "category": "punjabi_movies"
-  },
-  {
-    "id": "jmC1K6PvE6k",
-    "title": "BADNAAM - Full Punjabi Movie 2025 | Jai Randhawa, Jasmin Bhasin, Nikki Tamboli | Action Movie",
-    "channel": "Nova Movies Hindi",
-    "thumbnail": "https://i.ytimg.com/vi/jmC1K6PvE6k/hqdefault.jpg",
-    "duration": 9899,
+    "id": "-A_TgcXohoY",
+    "title": "Cycle 2 Full Movie | Ammy Virk | Simi Chahal | Gurpreet | New Superhit Punjabi Full Comedy Movies",
+    "channel": "Miniplex Screen",
+    "thumbnail": "https://i.ytimg.com/vi/-A_TgcXohoY/hqdefault.jpg",
+    "duration": 6799,
     "category": "punjabi_movies"
   },
   {
@@ -360,11 +336,43 @@
     "category": "punjabi_movies"
   },
   {
-    "id": "G-xtA1jnV7k",
-    "title": "Zaildar Saab (2026) | Ammy Virk & Tania | New Punjabi Movie 2026",
-    "channel": "Pollywood Dhamaka",
-    "thumbnail": "https://i.ytimg.com/vi/G-xtA1jnV7k/hqdefault.jpg",
-    "duration": 7211,
+    "id": "c05DQlZfpHY",
+    "title": "Manje Bistra 3 Full Movie | Ammy Virk | Punjabi Comedy Movie | Full HD Punjabi Film 2026",
+    "channel": "Apex Punjabi Movies",
+    "thumbnail": "https://i.ytimg.com/vi/c05DQlZfpHY/hqdefault.jpg",
+    "duration": 5028,
+    "category": "punjabi_movies"
+  },
+  {
+    "id": "_LRiw2maXU4",
+    "title": "New Punjabi Comedy Movie 2026 | Full HD Movie | Latest Punjabi Movie | Superhit Comedy Film #comedy",
+    "channel": "Lokdhun Virsa",
+    "thumbnail": "https://i.ytimg.com/vi/_LRiw2maXU4/hqdefault.jpg",
+    "duration": 6333,
+    "category": "punjabi_movies"
+  },
+  {
+    "id": "M9o-2xU4RIw",
+    "title": "2027/ Kaka Ji Full Movie | Punjabi Romantic Action Drama | Indian Punjabi Movie | Best Punjabi Movie",
+    "channel": "Ali Malik Az",
+    "thumbnail": "https://i.ytimg.com/vi/M9o-2xU4RIw/hqdefault.jpg",
+    "duration": 7231,
+    "category": "punjabi_movies"
+  },
+  {
+    "id": "i41qPBIv1PA",
+    "title": "Pagga Wale Munde (Best Comedy ) | Best Punjabi Movie 2026 | Diljit Dosanjh | Neeru Bajwa",
+    "channel": "Movie Magic",
+    "thumbnail": "https://i.ytimg.com/vi/i41qPBIv1PA/hqdefault.jpg",
+    "duration": 7514,
+    "category": "punjabi_movies"
+  },
+  {
+    "id": "twuwdEZWXzQ",
+    "title": "New Punjabi Full Movies 2026 | HATHYAR 3 - FULL MOVIE | Latest Full Punjabi Movies 2026",
+    "channel": "Starmine",
+    "thumbnail": "https://i.ytimg.com/vi/twuwdEZWXzQ/hqdefault.jpg",
+    "duration": 5012,
     "category": "punjabi_movies"
   }
 ]
